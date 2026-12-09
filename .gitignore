@@ -1,0 +1,23 @@
+# Archivos generados (se regeneran con las herramientas)
+reglas/generado/
+docs/pdf/*.pdf
+docs/pdf/*.html
+
+# Salidas y logs de ejecuciones locales
+resultados/*.log
+resultados/*.err
+resultados/*.txt
+sim_out.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Credenciales y entornos locales (nunca versionar)
+.env
+*.json.key
+*credentials*.json
+
+# CSV crudo de la Fase 1 (incluye eco del script); se versiona el _limpio
+resultados/fase1_usabilidad.csv

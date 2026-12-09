@@ -1,0 +1,28 @@
+# Reglas de calidad de seguros_bolivar_full.t_cartera_portal_aliados_full
+# Base generada el 2026-12-09. Los campos PENDIENTE los completa el responsable de la tabla.
+tabla: seguros_bolivar_full.t_cartera_portal_aliados_full
+ranking_uso: 58
+consultas_usuarios_180d: 54
+responsable: PENDIENTE
+severidad_defecto: PENDIENTE   # CRITICA | ALTA | MEDIA
+sla:
+  hora_limite: PENDIENTE   # "HH:MM", hora de Colombia
+  dias: PENDIENTE          # lista, p. ej. [L, M, X, J, V, S, D]
+carga:
+  modo: PENDIENTE          # REEMPLAZO_COMPLETO | ACUMULATIVA
+  reintentable: false      # true solo si la carga es idempotente
+fisico:   # informativo, tomado de INFORMATION_SCHEMA
+  tipo: BASE TABLE
+  tamano_gb: 2.3
+  filas: 2770641
+  particion: null
+  cluster: null
+  exige_filtro_particion: false
+reglas:
+  - tipo: FRESCURA_CARGA   # metadatos: última modificación frente al SLA
+  # FRESCURA_DATO pendiente: no hay una columna de fecha identificada para esta tabla
+  - tipo: VOLUMEN_BANDA   # mediana ± k·MAD del mismo día de la semana
+    k: 3.5
+    piso_relativo: 0.3
+    calendario: festivos_co
+    semanas_baseline: 8

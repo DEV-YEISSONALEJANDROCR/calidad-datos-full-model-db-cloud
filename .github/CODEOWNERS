@@ -1,0 +1,7 @@
+# Los nombres de equipo salen del ejemplo de la guía interna de repositorios.
+# CONFIRMAR que existen en la organización antes de activar la protección de ramas.
+* @segurosbolivar/project-team
+.github/** @segurosbolivar/devops-actions
+
+# Cuando haya responsable por tabla, una línea por archivo hace que el dueño apruebe sus reglas:
+# reglas/seguros_bolivar_full.t_facturacion_full.yaml @segurosbolivar/<equipo-dueño>

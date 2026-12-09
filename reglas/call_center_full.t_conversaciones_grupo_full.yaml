@@ -1,0 +1,31 @@
+# Reglas de calidad de call_center_full.t_conversaciones_grupo_full
+# Base generada el 2026-12-09. Los campos PENDIENTE los completa el responsable de la tabla.
+tabla: call_center_full.t_conversaciones_grupo_full
+ranking_uso: 30
+consultas_usuarios_180d: 151
+responsable: PENDIENTE
+severidad_defecto: PENDIENTE   # CRITICA | ALTA | MEDIA
+sla:
+  hora_limite: PENDIENTE   # "HH:MM", hora de Colombia
+  dias: PENDIENTE          # lista, p. ej. [L, M, X, J, V, S, D]
+carga:
+  modo: PENDIENTE          # REEMPLAZO_COMPLETO | ACUMULATIVA
+  reintentable: false      # true solo si la carga es idempotente
+fisico:   # informativo, tomado de INFORMATION_SCHEMA
+  tipo: BASE TABLE
+  tamano_gb: 60.9
+  filas: 107492578
+  particion: "fecha_inicio_participante (TIMESTAMP)"
+  cluster: [tipo_participante]
+  exige_filtro_particion: false
+reglas:
+  - tipo: FRESCURA_CARGA   # metadatos: última modificación frente al SLA
+  - tipo: FRESCURA_DATO
+    campo_fecha: fecha_inicio_participante
+    campo_fecha_origen: particion   # validar con el responsable
+    rezago_maximo_dias: PENDIENTE
+  - tipo: VOLUMEN_BANDA   # mediana ± k·MAD del mismo día de la semana
+    k: 3.5
+    piso_relativo: 0.3
+    calendario: festivos_co
+    semanas_baseline: 8

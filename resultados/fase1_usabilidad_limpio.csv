@@ -1,0 +1,623 @@
+dataset_id,table_id,consultas_usuarios,usuarios_distintos,consultas_usuarios_via_vista,pct_usuarios,pct_acum_usuarios,zona_pareto_usuarios,consultas_total,pct_total,pct_acum_total,zona_pareto_total,ultima_consulta_usuario
+seguros_bolivar_full,t_facturacion_full,2156,9,18,11.02,11.02,A,2975,1.67,44.15,A,2026-12-06 22:26:02
+seguros_bolivar_full,t_polizas_riesgos_endosos_full,1721,35,1200,8.8,19.82,A,18025,10.1,10.1,A,2026-12-04 22:29:29
+seguros_bolivar_full,t_resultados_comerciales_full,1284,15,859,6.56,26.38,A,4377,2.45,40.26,A,2026-12-06 21:30:05
+operaciones_log_fac_full,t_actividades_operacion_full,801,8,515,4.09,30.48,A,917,0.51,63.6,A,2026-12-06 15:00:14
+operaciones_log_fac_full,t_creados_operaciones_full,660,7,654,3.37,33.85,A,660,0.37,70.65,A,2026-12-04 19:03:01
+seguros_bolivar_full,t_siniestros_full,617,25,372,3.15,37.01,A,14963,8.39,18.49,A,2026-12-03 16:40:17
+golden_records_full,t_contactabilidad_clientes_full,564,16,77,2.88,39.89,A,10496,5.88,24.37,A,2026-12-05 23:05:02
+seguros_bolivar_full,t_polizas_tom_ase_vigentes_full,503,18,170,2.57,42.46,A,4473,2.51,37.8,A,2026-12-03 19:08:22
+seguros_bolivar_full,t_indemnizaciones_bienestar_full,432,4,427,2.21,44.67,A,456,0.26,76.83,A,2026-12-04 16:08:12
+davivienda_full,t_individuos_relacionados_pn_pj_full,367,3,352,1.88,46.55,A,387,0.22,80.1,A,2026-12-06 15:00:17
+golden_records_full,t_clientes_vigentes_full,327,13,44,1.67,48.22,A,1267,0.71,56.74,A,2026-12-03 16:40:17
+seguros_bolivar_full,t_autos_riesgos_endosos_full,246,13,187,1.26,49.48,A,9924,5.56,29.93,A,2026-12-03 20:13:10
+seguros_bolivar_full,t_clientes_juridicos_full,242,9,122,1.24,50.71,A,4881,2.74,32.67,A,2026-12-04 09:03:33
+operaciones_log_fac_full,t_expedidos_operaciones_full,238,5,233,1.22,51.93,A,244,0.14,88.3,B,2026-12-04 16:57:53
+seguros_bolivar_full,t_clientes_naturales_full,226,7,77,1.16,53.09,A,4691,2.63,35.3,A,2026-12-04 20:26:00
+davivienda_full,vw_blvr_con_individuos_pn_datos_basicos_full,204,2,0,1.04,54.13,A,212,0.12,89.32,B,2026-12-06 18:00:06
+seguros_bolivar_full,t_detalles_bancaseguros_full,201,9,117,1.03,56.18,A,2042,1.14,49.07,A,2026-11-12 16:11:13
+davivienda_full,t_contactabilidad_clientes_full,201,3,0,1.03,55.16,A,1295,0.73,56.03,A,2026-12-06 11:00:23
+operaciones_log_fac_full,t_devueltos_operaciones_full,197,3,179,1.01,57.19,A,197,0.11,90.0,B,2026-12-06 14:00:19
+seguros_bolivar_full,t_cliente_portal_aliados_full,195,6,48,1.0,58.19,A,248,0.14,87.75,B,2026-12-01 16:13:37
+seguros_bolivar_full,t_datacredito_bolivar_full,183,4,3,0.94,59.12,A,533,0.3,73.28,A,2026-11-30 21:53:52
+el_libertador_full,t_formulario_estudios_full,182,3,132,0.93,61.91,A,1075,0.6,62.02,A,2026-12-04 09:00:16
+bancaseguros_full,comercial_t_planta_asesores_full,182,4,144,0.93,60.05,A,312,0.17,84.83,B,2026-11-24 19:57:37
+bancaseguros_full,comercial_t_planta_informad_full,182,4,144,0.93,60.98,A,312,0.17,85.0,B,2026-11-24 19:57:37
+operaciones_log_fac_full,t_movimientos_solicitudes_operacion_full,181,1,173,0.93,62.84,A,315,0.18,84.48,B,2026-12-06 14:00:19
+bancaseguros_full,comercial_t_comdavidiario_full,172,4,144,0.88,63.72,A,491,0.28,74.7,A,2026-11-24 19:57:37
+jelpit_full,t_usuarios_jelpit_conjuntos_full,169,3,0,0.86,64.58,A,208,0.12,89.43,B,2026-12-03 15:25:14
+bancaseguros_full,t_causacion_full,167,1,0,0.85,65.44,A,191,0.11,90.33,B,2026-11-20 14:00:40
+bancaseguros_full,comercial_t_nuev_carg_siner_full,164,3,144,0.84,66.27,A,292,0.16,85.68,B,2026-11-24 19:57:37
+call_center_full,t_conversaciones_grupo_full,151,11,94,0.77,67.05,A,746,0.42,69.5,A,2026-12-04 00:48:51
+el_libertador_full,t_estudios_full,150,7,137,0.77,67.81,A,1215,0.68,58.11,A,2026-12-04 09:00:16
+seguros_bolivar_full,t_antiguedad_cliente_full,142,2,14,0.73,68.54,A,775,0.43,66.95,A,2026-12-03 18:59:59
+seguros_bolivar_full,t_planta_comercial_historica_full,140,4,129,0.72,69.26,A,195,0.11,90.22,B,2026-11-30 16:57:25
+seguros_bolivar_full,t_estrategia_renovacion_portal_aliados_full,136,4,17,0.7,69.95,A,137,0.08,93.26,B,2026-11-23 20:36:16
+seguros_bolivar_full,t_riesgos_coberturas_full,126,8,35,0.64,70.59,A,797,0.45,66.07,A,2026-12-03 15:24:09
+seguros_bolivar_full,t_tienda_seguros_salud_agentes_full,120,2,101,0.61,71.21,A,263,0.15,86.6,B,2026-10-06 16:38:19
+davivienda_full,t_datacredito_bimestral2_full,119,8,10,0.61,71.82,A,1893,1.06,50.13,A,2026-12-03 15:23:19
+contact_center_full,t_detalle_conversaciones_infobip_full,117,5,110,0.6,72.41,A,118,0.07,96.36,C,2026-12-04 00:38:09
+seguros_bolivar_full,t_polizas_full,116,11,69,0.59,73.01,A,614,0.34,71.36,A,2026-12-03 16:40:17
+seguros_bolivar_full,t_cliente_portal_aliados_resumen_v2_full,108,3,3,0.55,73.56,A,129,0.07,94.08,B,2026-12-01 14:39:13
+bancaseguros_full,comercial_t_planta_dv_full,106,4,78,0.54,74.1,A,108,0.06,96.74,C,2026-11-24 19:57:37
+seguros_bolivar_full,t_intermediarios_al_dia_siniestros_full,90,1,7,0.46,74.56,A,201,0.11,89.78,B,2026-11-17 21:52:52
+bancaseguros_full,comercial_t_oficinas_dav_full,88,3,78,0.45,75.01,A,88,0.05,97.16,C,2026-11-24 19:57:37
+contact_center_full,t_contenido_conversaciones_whatsapp_full,87,9,72,0.44,75.46,A,347,0.19,83.37,B,2026-12-04 00:38:09
+encuestas_full,t_encuestas_survicate_embebido_full,87,4,82,0.44,75.9,A,246,0.14,88.02,B,2026-11-26 14:15:48
+call_center_full,t_metricas_llamadas_full,81,5,71,0.41,76.32,A,119,0.07,96.3,C,2026-12-02 20:50:44
+seguros_bolivar_full,t_pagos_siniestros_full,79,9,60,0.4,76.72,A,402,0.23,79.21,A,2026-12-03 16:40:17
+bienestar_seguros_bolivar_full,t_pagos_arl_full,76,5,59,0.39,77.11,A,381,0.21,80.74,B,2026-12-03 16:40:17
+davivienda_full,t_clientes_pn_full,72,10,18,0.37,77.48,A,1232,0.69,57.43,A,2026-12-03 15:23:01
+cartera_full,t_reporte_general_cartera_full,72,5,19,0.37,77.84,A,474,0.27,75.79,A,2026-11-30 16:57:25
+seguros_bolivar_full,t_riesgos_exposicion_full,64,4,13,0.33,78.17,A,976,0.55,62.57,A,2026-11-24 14:13:25
+seguros_bolivar_full,t_polizas_tom_ase_ben_vigentes_full,63,6,17,0.32,78.49,A,94,0.05,96.96,C,2026-11-26 22:13:15
+seguros_bolivar_full,t_recaudo_full,61,10,31,0.31,78.8,A,1837,1.03,51.16,A,2026-12-02 14:48:27
+call_center_full,t_purecloud_transcripciones_full,59,5,21,0.3,79.11,A,456,0.26,77.09,A,2026-11-19 18:58:31
+davivienda_full,vw_blvr_con_individuos_pn_contactabilidad_full,57,3,6,0.29,79.4,A,574,0.32,72.67,A,2026-09-28 16:46:23
+bienestar_seguros_bolivar_full,t_maestro_siniestros_is_mes_actual_full,55,1,0,0.28,79.96,A,61,0.03,97.57,C,2026-12-01 09:16:22
+financiero_seguros_bolivar_full,t_listado_persistencia_historico_full,55,1,11,0.28,79.68,A,55,0.03,97.9,C,2026-11-16 13:55:14
+seguros_bolivar_full,t_cartera_portal_aliados_full,54,5,27,0.28,80.24,A,205,0.11,89.67,B,2026-12-01 16:13:37
+seguros_bolivar_full,t_cliente_portal_aliados_resumen_full,52,3,8,0.27,80.5,B,52,0.03,97.96,C,2026-10-30 16:09:56
+seguros_bolivar_full,t_indemnizaciones_estados_full,48,4,19,0.25,80.75,B,50,0.03,98.07,C,2026-12-01 14:20:17
+seguros_bolivar_full,t_autos_cotizaciones_full,45,4,26,0.23,80.98,B,1367,0.77,54.55,A,2026-10-13 15:26:03
+seguros_bolivar_full,t_polizas_financiadas_portal_aliados_full,45,3,15,0.23,81.21,B,191,0.11,90.43,B,2026-12-03 16:40:20
+seguros_bolivar_full,t_cotizaciones_full,44,3,25,0.22,81.43,B,767,0.43,67.81,A,2026-08-10 15:02:17
+seguros_bolivar_full,t_tienda_seguros_salud_bolivar_full,43,2,5,0.22,81.65,B,59,0.03,97.67,C,2026-12-04 16:29:48
+ops_datacloud_full,t_campanas_salesforce_new_full,42,2,0,0.21,81.87,B,2365,1.33,45.47,A,2026-11-06 16:51:50
+erp_cadena_abastecimiento_full,t_gastos_full,41,2,19,0.21,82.08,B,258,0.14,87.18,B,2026-12-04 16:34:51
+seguros_bolivar_full,t_riesgos_exposicion_mes_full,40,1,0,0.2,82.28,B,180,0.1,91.36,B,2026-07-04 03:17:53
+davivienda_full,t_cartera_full,39,3,21,0.2,82.48,B,915,0.51,64.12,A,2026-11-16 18:00:09
+talento_humano_full,t_idoneidad_intermediarios_full,39,3,15,0.2,82.68,B,118,0.07,96.43,C,2026-12-04 12:35:09
+contact_center_full,t_gestion_crm_multiproducto_full,38,2,12,0.19,83.07,B,153,0.09,92.38,B,2026-11-26 20:19:03
+bancaseguros_full,t_actividades_indemnizaciones_full,38,7,33,0.19,82.87,B,74,0.04,97.39,C,2026-11-26 16:01:36
+financiero_seguros_bolivar_full,t_snetos_cantidades_mensual_full,35,2,12,0.18,83.78,B,41,0.02,98.4,C,2026-11-09 11:58:10
+seguros_bolivar_full,t_tienda_autos_bolivar_full,35,2,4,0.18,83.96,B,35,0.02,98.6,C,2026-11-05 02:47:18
+bienestar_seguros_bolivar_full,t_maestro_siniestros_arl_historico_full,35,1,0,0.18,83.61,B,35,0.02,98.58,C,2026-11-03 14:26:14
+seguros_bolivar_full,t_informe_360_gh_full,35,4,15,0.18,83.25,B,35,0.02,98.55,C,2026-11-12 20:38:31
+contact_center_full,t_logs_whatsapp_servicios_clientes_full,35,4,34,0.18,83.43,B,35,0.02,98.57,C,2026-11-06 17:14:41
+davivienda_full,t_credito_desembolsos_full,34,4,22,0.17,84.31,B,97,0.05,96.85,C,2026-12-03 15:23:50
+el_libertador_full,t_clientes_vigentes_libertador_full,34,1,0,0.17,84.14,B,34,0.02,98.64,C,2026-11-30 21:54:02
+seguros_bolivar_full,t_clientes_naturales_vigentes_full,33,6,19,0.17,84.65,B,321,0.18,84.3,B,2026-12-03 15:22:39
+seguros_bolivar_full,t_auditoria_ordenes_pago_full,33,7,27,0.17,84.48,B,92,0.05,97.01,C,2026-12-02 20:02:26
+seguros_bolivar_full,t_asegurados_full,31,4,17,0.16,84.81,B,1477,0.83,53.0,A,2026-11-24 15:23:47
+seguros_bolivar_full,t_historico_clientes_terceros_full,31,1,4,0.16,85.12,B,142,0.08,92.95,B,2026-07-06 21:45:37
+seguros_bolivar_full,t_conocimiento_cliente_juridico_full,31,6,23,0.16,84.96,B,46,0.03,98.21,C,2026-11-12 20:37:59
+financiero_seguros_bolivar_full,t_listado_persistencia_mes_actual_full,30,1,10,0.15,85.28,B,37,0.02,98.49,C,2026-11-16 13:50:19
+bienestar_seguros_bolivar_full,t_maestro_siniestros_arl_mes_actual_full,30,1,0,0.15,85.43,B,36,0.02,98.53,C,2026-12-01 09:09:08
+el_libertador_full,t_solicitudes_online_modelo_analitica_full,29,1,14,0.15,86.17,B,473,0.27,76.05,A,2026-10-28 15:21:42
+contact_center_full,t_clientes_interacciones_whatsapp_full,29,1,21,0.15,85.58,B,147,0.08,92.63,B,2026-12-01 20:42:14
+fasecolda_full,t_fasecolda_consumos_externos_internos_full,29,1,7,0.15,85.73,B,142,0.08,92.87,B,2026-10-30 20:26:38
+financiero_seguros_bolivar_full,t_movimientos_cuentas_contables_full,29,3,0,0.15,86.02,B,29,0.02,98.73,C,2026-09-14 20:11:21
+bienestar_seguros_bolivar_full,t_maestro_siniestros_is_historico_full,29,1,2,0.15,85.87,B,29,0.02,98.71,C,2026-11-03 14:46:31
+jelpit_full,t_conjuntos_copropiedades_full,28,4,10,0.14,86.31,B,1351,0.76,55.31,A,2026-12-03 15:47:27
+bancaseguros_full,t_facturacion_deudores_full,28,4,10,0.14,86.46,B,140,0.08,93.03,B,2026-09-23 15:48:16
+financiero_seguros_bolivar_full,t_ordenes_pago_con_restriccion_full,28,6,26,0.14,86.74,B,94,0.05,96.91,C,2026-12-02 20:02:26
+contact_center_full,t_logs_ivr_intermediarios_full,28,4,27,0.14,86.6,B,28,0.02,98.79,C,2026-11-06 04:34:15
+bienestar_seguros_bolivar_full,t_salud_polizas_asegurados_full,27,5,9,0.14,86.88,B,325,0.18,84.12,B,2026-12-02 14:12:59
+talento_humano_full,t_golden_records_historico_full,26,3,0,0.13,87.01,B,313,0.18,84.65,B,2026-12-03 15:24:09
+erp_cadena_abastecimiento_full,t_terceros_gastos_full,26,1,14,0.13,87.28,B,243,0.14,88.57,B,2026-12-03 16:40:17
+financiero_seguros_bolivar_full,t_snetos_reaseguros_mensual_full,26,2,12,0.13,87.15,B,32,0.02,98.66,C,2026-11-09 12:00:45
+contact_center_full,t_mwi_logs_servicio_intermediarios_full,25,4,24,0.13,87.66,B,25,0.01,98.92,C,2026-11-06 04:34:15
+jelpit_full,t_jelpit_pagos_cuentas_full,25,1,1,0.13,87.41,B,25,0.01,98.89,C,2026-12-03 21:07:39
+contact_center_full,t_logs_servicio_intermediarios_whatsapp_full,25,4,24,0.13,87.54,B,25,0.01,98.91,C,2026-11-06 04:34:15
+seguros_bolivar_full,t_tienda_seguros_hogar_full,24,2,0,0.12,87.79,B,86,0.05,97.26,C,2026-11-16 11:00:11
+seguros_bolivar_full,t_asegurados_salud_acc_esc_full,22,4,0,0.11,87.9,B,219,0.12,89.08,B,2026-12-03 19:00:32
+seguros_bolivar_full,t_primas_estadisticas_full,22,2,5,0.11,88.01,B,61,0.03,97.61,C,2026-11-12 16:09:21
+seguros_bolivar_full,t_roles_terceros_naturales_juridicos_full,22,2,20,0.11,88.12,B,22,0.01,98.99,C,2026-12-03 16:40:17
+bienestar_seguros_bolivar_full,t_plaact_arl_full,21,4,13,0.11,88.55,B,1192,0.67,59.46,A,2026-12-02 15:44:29
+runt_full,t_vehiculos_full,21,1,18,0.11,88.98,B,760,0.43,68.23,A,2026-10-13 15:26:03
+seguros_bolivar_full,t_pagos_indemnizaciones_rechazadas_full,21,6,20,0.11,88.45,B,401,0.22,79.44,A,2026-12-02 20:02:26
+seguros_bolivar_full,t_clientes_juridicos_vigentes_full,21,5,7,0.11,88.23,B,145,0.08,92.79,B,2026-12-03 15:22:39
+seguros_bolivar_full,t_detalle_recurrencia_full,21,2,0,0.11,88.34,B,49,0.03,98.15,C,2026-11-09 21:44:54
+seguros_bolivar_full,terceros_medios_comunicacion_calidad_detalle_SFC_full,21,2,2,0.11,89.09,B,35,0.02,98.62,C,2026-09-24 15:12:54
+financiero_seguros_bolivar_full,t_snetos_primas_mensual_full,21,2,8,0.11,88.88,B,27,0.02,98.85,C,2026-11-09 11:58:34
+seguros_bolivar_full,t_pyg_tomador_completo_full,21,3,5,0.11,88.66,B,23,0.01,98.98,C,2026-12-01 14:09:13
+seguros_bolivar_full,t_securitas_grupo_arl_full,21,1,1,0.11,88.77,B,21,0.01,99.02,C,2026-11-24 20:42:29
+el_libertador_full,t_movimientos_rsa_arrendamiento_full,20,1,15,0.1,89.3,B,43,0.02,98.33,C,2026-11-09 13:54:22
+el_libertador_full,t_siniestros_contactabilidad_davivienda_full,20,2,10,0.1,89.4,B,20,0.01,99.05,C,2026-10-27 20:50:46
+seguros_bolivar_full,t_convenciones_comerciales_full,20,2,0,0.1,89.19,B,20,0.01,99.04,C,2026-11-09 21:44:54
+bienestar_seguros_bolivar_full,t_trabajadores_arl_full,19,4,16,0.1,89.69,B,466,0.26,76.58,A,2026-11-26 22:13:15
+asistencia_bolivar_full,ta_opcion26_full,19,3,9,0.1,89.79,B,228,0.13,88.83,B,2026-12-03 15:27:24
+logs_aplicativos_it_full,t_centralizador_logs_informe_full,19,1,0,0.1,89.49,B,112,0.06,96.62,C,2026-07-29 22:34:03
+seguros_bolivar_full,t_tienda_seguros_autos_full,19,2,4,0.1,89.59,B,19,0.01,99.12,C,2026-08-13 14:04:35
+cien_cuadras_full,t_pagos_planes_inmobiliarias_full,18,1,7,0.09,90.06,B,468,0.26,76.31,A,2026-08-11 21:33:34
+seguros_bolivar_full,t_autos_siniestros_detalle_full,18,2,12,0.09,89.88,B,280,0.16,85.99,B,2026-11-24 14:15:56
+el_libertador_full,t_solicitudes_offline_modelo_analitica_full,18,1,4,0.09,90.25,B,157,0.09,92.3,B,2026-09-28 16:51:15
+seguros_bolivar_full,t_polizas_prima_nodevengada_full,18,2,17,0.09,90.15,B,89,0.05,97.11,C,2026-11-05 13:25:25
+financiero_seguros_bolivar_full,t_liquidaciones_full,18,2,18,0.09,89.97,B,28,0.02,98.78,C,2026-08-04 13:48:37
+seguros_bolivar_full,t_hogar_riesgos_endosos_full,17,3,17,0.09,90.42,B,1189,0.67,60.13,A,2026-11-13 14:29:38
+seguros_bolivar_full,t_convencion_recurrencia_full,17,2,0,0.09,90.33,B,17,0.01,99.14,C,2026-11-09 21:44:54
+seguros_bolivar_full,t_soat_riesgos_endosos_full,16,4,16,0.08,90.91,B,2043,1.14,47.92,A,2026-11-09 18:43:35
+el_libertador_full,t_siniestros_alistamientos_full,16,1,4,0.08,90.67,B,341,0.19,83.75,B,2026-10-21 18:19:51
+el_libertador_full,t_solicitudes_full,16,5,5,0.08,90.99,B,300,0.17,85.51,B,2026-12-03 15:25:22
+operaciones_log_fac_full,t_submovimientos_escritorios_operacion_full,16,2,4,0.08,91.07,B,87,0.05,97.21,C,2026-10-28 15:22:20
+financiero_seguros_bolivar_full,t_snetos_cantidades_historico_full,16,2,5,0.08,90.75,B,16,0.01,99.19,C,2026-09-09 20:57:27
+seguros_bolivar_full,t_comisiones_portal_aliados_full,16,2,1,0.08,90.5,B,16,0.01,99.17,C,2026-10-29 23:20:59
+financiero_seguros_bolivar_full,t_snetos_primas_historico_full,16,2,1,0.08,90.83,B,16,0.01,99.2,C,2026-11-09 11:58:59
+bienestar_seguros_bolivar_full,t_directorio_medico_salud_full,16,3,9,0.08,90.58,B,16,0.01,99.18,C,2026-10-01 14:42:37
+jelpit_full,t_pagos_propiedades_full,15,2,7,0.08,91.3,B,1212,0.68,58.79,A,2026-12-03 15:47:27
+cartera_full,t_vigentes_prestamos_full,15,2,10,0.08,91.61,B,894,0.5,65.13,A,2026-12-02 14:48:27
+seguros_bolivar_full,t_portafolio_vigente_cliente_full,15,6,7,0.08,91.46,B,127,0.07,96.02,C,2026-12-01 21:36:17
+seguros_bolivar_full,t_iva_endosos_polizas_full,15,2,0,0.08,91.15,B,89,0.05,97.06,C,2026-10-30 20:31:11
+contact_center_full,t_planificacion_mallas_usuarios_full,15,2,9,0.08,91.38,B,17,0.01,99.15,C,2026-10-01 19:31:11
+financiero_seguros_bolivar_full,t_snetos_reaseguros_historico_full,15,2,3,0.08,91.53,B,15,0.01,99.25,C,2026-11-09 11:57:29
+seguros_bolivar_full,t_log_eventos_gestor_full,15,1,1,0.08,91.23,B,15,0.01,99.23,C,2026-11-13 21:26:58
+el_libertador_full,t_segmentos_full,14,2,6,0.07,92.11,B,708,0.4,69.89,A,2026-11-05 21:07:57
+cartera_full,t_facturacion_precobros_full,14,3,1,0.07,91.83,B,244,0.14,88.43,B,2026-07-22 16:04:05
+call_center_full,t_presencia_agentes_full,14,3,14,0.07,92.04,B,42,0.02,98.36,C,2026-11-20 13:46:59
+seguros_bolivar_full,t_datos_sismo_celulares_correos_full,14,1,12,0.07,91.68,B,14,0.01,99.26,C,2026-08-14 23:05:07
+seguros_bolivar_full,t_precobros_poliza_full,14,4,12,0.07,91.97,B,14,0.01,99.29,C,2026-12-03 21:54:17
+seguros_bolivar_full,t_informacion_terceros_full,14,1,2,0.07,91.9,B,14,0.01,99.28,C,2026-08-18 20:13:15
+seguros_bolivar_full,t_detalle_multiramo_full,14,2,0,0.07,91.75,B,14,0.01,99.27,C,2026-11-09 21:44:54
+seguros_bolivar_full,t_historico_salario_arl_full,13,3,0,0.07,92.18,B,195,0.11,90.11,B,2026-12-03 19:00:05
+operaciones_log_fac_full,t_rechazados_operaciones_full,13,2,4,0.07,92.38,B,135,0.08,93.64,B,2026-11-27 17:01:13
+seguros_bolivar_full,t_intermediarios_al_dia_siniestros_autos_full,13,2,0,0.07,92.24,B,46,0.03,98.23,C,2026-11-24 14:16:12
+seguros_bolivar_full,t_proyectos_decenales_full,13,2,0,0.07,92.31,B,38,0.02,98.44,C,2026-11-11 22:22:20
+seguros_bolivar_full,t_servicio_marcas_resultado_full,12,2,6,0.06,92.99,B,259,0.15,86.89,B,2026-07-06 16:45:48
+contact_center_full,t_gestion_clientes_campanas_dirigidas_full,12,4,2,0.06,92.68,B,176,0.1,91.66,B,2026-11-26 19:32:37
+el_libertador_full,t_ingresos_retiros_diario_full,12,1,1,0.06,92.75,B,58,0.03,97.71,C,2026-11-05 19:50:17
+contact_center_full,t_prospeccion_comercial_mercadeo_full,12,3,3,0.06,92.93,B,51,0.03,98.04,C,2026-09-02 16:37:19
+seguros_bolivar_full,t_condiciones_polizas_transporte_full,12,1,2,0.06,92.56,B,19,0.01,99.08,C,2026-09-07 16:24:47
+bancaseguros_full,t_endosos_stock_full,12,1,10,0.06,92.62,B,12,0.01,99.4,C,2026-07-16 21:55:48
+contact_center_full,t_adherencia_diaria_usuarios_full,12,2,9,0.06,92.44,B,12,0.01,99.36,C,2026-10-01 19:31:11
+seguros_bolivar_full,t_comisiones_portal_aliados_v2_full,12,1,1,0.06,92.5,B,12,0.01,99.4,C,2026-09-11 01:30:50
+call_center_full,t_logs_analisis_transcripciones_full,12,2,8,0.06,92.81,B,12,0.01,99.41,C,2026-09-16 16:53:55
+seguros_bolivar_full,t_precobros_detalle_full,12,2,10,0.06,92.87,B,12,0.01,99.42,C,2026-12-03 22:04:46
+bienestar_seguros_bolivar_full,t_detalles_siniestros_arl_full,11,4,8,0.06,93.16,B,585,0.33,72.35,A,2026-11-10 15:25:41
+seguros_bolivar_full,t_incidencias_supervisores_obra_full,11,2,5,0.06,93.22,B,61,0.03,97.54,C,2026-12-01 18:38:29
+bancaseguros_full,t_sabana_siniestros_full,11,2,4,0.06,93.5,B,14,0.01,99.31,C,2026-12-01 15:35:45
+bienestar_seguros_bolivar_full,t_pensionados_bolivar_full,11,2,2,0.06,93.27,B,14,0.01,99.29,C,2026-11-23 16:01:05
+financiero_seguros_bolivar_full,t_polizas_subproductos_full,11,1,10,0.06,93.33,B,11,0.01,99.47,C,2026-12-04 09:00:19
+seguros_bolivar_full,t_bonificaciones_grupos_homogeneos_full,11,3,6,0.06,93.05,B,11,0.01,99.44,C,2026-12-01 19:09:05
+contact_center_full,t_clientes_interacciones_contactabilidad_full,11,2,1,0.06,93.1,B,11,0.01,99.45,C,2026-08-20 13:19:38
+cartera_full,t_reporte_prestamos_muric_full,11,3,0,0.06,93.44,B,11,0.01,99.48,C,2026-11-20 16:29:22
+seguros_bolivar_full,t_proascol_dbt_full,11,1,8,0.06,93.38,B,11,0.01,99.48,C,2026-11-24 15:59:59
+cien_cuadras_full,t_leads_cien_cuadras_full,10,3,5,0.05,93.75,B,3966,2.22,42.48,A,2026-12-01 14:18:19
+seguros_bolivar_full,t_pqrs_full,10,3,9,0.05,93.86,B,404,0.23,78.99,A,2026-10-08 21:14:07
+bienestar_seguros_bolivar_full,t_datos_polizas_arl_full,10,3,8,0.05,93.65,B,349,0.2,83.17,B,2026-11-03 15:59:55
+seguros_bolivar_full,t_asegurados_principal_full,10,2,0,0.05,93.55,B,83,0.05,97.3,C,2026-10-30 20:32:46
+seguros_bolivar_full,ta_agrupador_comercial_ramo_general_full,10,2,0,0.05,94.11,B,48,0.03,98.18,C,2026-12-01 14:50:51
+financiero_seguros_bolivar_full,t_beneficiarios_full,10,1,10,0.05,93.6,B,19,0.01,99.07,C,2026-12-04 09:00:19
+financiero_seguros_bolivar_full,t_informacion_siniestros_full,10,1,10,0.05,93.7,B,19,0.01,99.09,C,2026-12-04 09:00:19
+financiero_seguros_bolivar_full,t_reservas_siniestros_full,10,1,10,0.05,94.01,B,19,0.01,99.11,C,2026-12-04 09:00:19
+financiero_seguros_bolivar_full,t_pretension_full,10,1,10,0.05,93.91,B,10,0.01,99.52,C,2026-12-04 09:00:19
+financiero_seguros_bolivar_full,t_resultado_liquidacion_full,10,1,10,0.05,94.06,B,10,0.01,99.53,C,2026-12-04 09:00:19
+seguros_bolivar_full,t_produccion_portal_aliados_full,10,3,1,0.05,93.96,B,10,0.01,99.52,C,2026-10-29 23:21:21
+talento_humano_full,t_novedades_intermediarios_full,10,1,9,0.05,93.8,B,10,0.01,99.51,C,2026-08-06 21:24:50
+salud_full,t_asegurados_full,9,3,4,0.05,94.2,B,164,0.09,91.94,B,2026-09-14 16:36:34
+contact_center_full,t_clientes_interacciones_email_full,9,3,0,0.05,94.29,B,157,0.09,92.21,B,2026-10-28 14:05:02
+cartera_full,t_estadisticas_debito_automatico_full,9,1,2,0.05,94.48,B,137,0.08,93.18,B,2026-09-16 13:44:03
+cien_cuadras_full,t_transacciones_full,9,1,0,0.05,94.8,B,137,0.08,93.34,B,2026-08-11 21:23:11
+call_center_full,t_logs_analisis_transcripciones_conservacion_full,9,3,1,0.05,94.62,B,135,0.08,93.57,B,2026-10-27 02:54:47
+seguros_bolivar_full,t_historico_terceros_autoriza_full,9,3,2,0.05,94.57,B,123,0.07,96.16,C,2026-09-07 16:02:50
+seguros_bolivar_full,Nivel_De_Riesgo_SFC_full,9,1,1,0.05,94.16,B,51,0.03,97.98,C,2026-12-03 16:39:21
+bienestar_seguros_bolivar_full,t_seguimiento_calificacion_arl_full,9,2,6,0.05,94.75,B,14,0.01,99.33,C,2026-12-02 19:21:49
+bancaseguros_full,t_causacion_contable_full,9,2,2,0.05,94.25,B,11,0.01,99.45,C,2026-08-24 19:02:57
+cien_cuadras_full,t_conversaciones_mia_general_full,9,1,3,0.05,94.39,B,10,0.01,99.49,C,2026-11-25 13:41:40
+bancaseguros_full,t_trazabilidad_caidas_full,9,2,7,0.05,94.85,B,9,0.01,99.57,C,2026-11-09 19:30:07
+el_libertador_full,t_contratos_vigentes_mes_full,9,1,0,0.05,94.34,B,9,0.01,99.54,C,2026-07-17 14:57:58
+empresas_full,t_estados_financieros_emis_full,9,2,7,0.05,94.52,B,9,0.01,99.56,C,2026-12-02 16:58:15
+seguros_bolivar_full,t_ordenes_pago_temporal_full,9,1,0,0.05,94.66,B,9,0.01,99.56,C,2026-07-31 17:18:38
+seguros_bolivar_full,t_recaudo_portal_aliados_full,9,2,0,0.05,94.71,B,9,0.01,99.57,C,2026-10-30 17:00:43
+seguros_bolivar_full,t_cumulos_terremoto_full,9,2,5,0.05,94.43,B,9,0.01,99.55,C,2026-08-27 19:41:28
+ops_datacloud_full,t_campanas_purecloud_full,8,1,0,0.04,94.97,B,1398,0.78,53.78,A,2026-09-11 18:38:46
+google_analytics_full,t_eventos_seguros_bolivar_full,8,3,4,0.04,95.21,C,772,0.43,67.38,A,2026-09-23 15:54:39
+seguros_bolivar_full,t_control_expert_postsite_full,8,2,7,0.04,95.13,C,513,0.29,74.14,A,2026-11-30 13:38:57
+el_libertador_full,t_biometria_full,8,1,8,0.04,94.93,B,343,0.19,83.56,B,2026-10-20 16:27:54
+cartera_full,t_reporte_debito_automatico_agrupado_full,8,2,2,0.04,95.46,C,261,0.15,86.74,B,2026-11-30 16:57:25
+seguros_bolivar_full,t_aportes_extraordinarios_full,8,1,0,0.04,94.89,B,187,0.1,90.54,B,2026-08-04 21:01:10
+empresas_full,t_monitoreo_tranquilidad_pymes_full,8,1,0,0.04,95.38,C,148,0.08,92.55,B,2026-10-01 16:43:43
+contact_center_full,t_clientes_interacciones_whatsapp_ssot_full,8,1,8,0.04,95.09,C,12,0.01,99.38,C,2026-12-01 20:11:53
+encuestas_full,t_encuestas_survicate_full,8,5,1,0.04,95.17,C,10,0.01,99.5,C,2026-11-09 15:05:32
+seguros_bolivar_full,t_maestra_intermediarios_1_full,8,1,7,0.04,95.34,C,8,0.0,99.6,C,2026-10-16 14:48:57
+financiero_seguros_bolivar_full,t_saldos_snetos_contratos_f290_compania3_full,8,1,0,0.04,95.62,C,8,0.0,99.63,C,2026-11-07 10:01:00
+financiero_seguros_bolivar_full,t_saldos_snetos_contratos_f290_compania2_full,8,1,0,0.04,95.58,C,8,0.0,99.62,C,2026-11-07 10:00:56
+seguros_bolivar_full,t_ubicaciones_canal_full,8,1,1,0.04,95.75,C,8,0.0,99.64,C,2026-06-22 14:59:41
+financiero_seguros_bolivar_full,t_cantidad_snetos_polizas_f290_compania3_full,8,1,0,0.04,95.05,C,8,0.0,99.59,C,2026-11-07 10:00:51
+bancaseguros_full,t_slo_datadog_full,8,1,6,0.04,95.66,C,8,0.0,99.63,C,2026-07-29 20:05:17
+empresas_full,t_log_clasificacion_uniforme_actividades_economicas_full,8,1,0,0.04,95.3,C,8,0.0,99.6,C,2026-09-08 14:46:32
+financiero_seguros_bolivar_full,t_cantidad_snetos_polizas_f290_compania2_full,8,1,0,0.04,95.01,B,8,0.0,99.58,C,2026-11-07 10:00:45
+seguros_bolivar_full,t_suscripciones_bolivar_full,8,2,1,0.04,95.71,C,8,0.0,99.63,C,2026-10-13 16:29:58
+financiero_seguros_bolivar_full,t_saldos_netos_reaseguros_f290_compania2_full,8,1,0,0.04,95.5,C,8,0.0,99.61,C,2026-11-07 10:00:38
+seguros_bolivar_full,t_fichas_tecnicas_negociaciones_autos_full,8,1,2,0.04,95.26,C,8,0.0,99.59,C,2026-11-13 19:36:19
+cartera_full,t_prestamos_vigentes_finanseguros_full,8,1,1,0.04,95.42,C,8,0.0,99.61,C,2026-12-03 16:42:45
+financiero_seguros_bolivar_full,t_saldos_netos_reaseguros_f290_compania3_full,8,1,0,0.04,95.54,C,8,0.0,99.62,C,2026-11-07 10:00:42
+el_libertador_full,t_avisos_full,7,1,2,0.04,95.78,C,589,0.33,71.69,A,2026-08-12 20:11:50
+logs_aplicativos_it_full,t_logs_resultados_consultas_fasecolda_full,7,1,0,0.04,96.1,C,426,0.24,78.3,A,2026-09-29 16:40:13
+financiero_seguros_bolivar_full,t_facturacion_precobros_detalle_full,7,5,4,0.04,96.0,C,268,0.15,86.45,B,2026-07-27 14:53:13
+encuestas_full,t_encuestas_purecloud_full,7,3,4,0.04,95.96,C,137,0.08,93.11,B,2026-11-09 17:09:42
+asistencia_bolivar_full,t_llamadas_caracteristicas_causa_full,7,2,7,0.04,96.07,C,135,0.08,93.49,B,2026-12-01 16:51:58
+seguros_bolivar_full,t_conocimiento_cliente_full,7,1,5,0.04,95.89,C,14,0.01,99.26,C,2026-11-18 22:44:40
+bienestar_seguros_bolivar_full,t_informe_efectividad_casos_arl_full,7,2,1,0.04,96.03,C,13,0.01,99.35,C,2026-07-10 15:35:27
+talento_humano_full,t_seguimiento_nomina_full,7,3,7,0.04,96.25,C,13,0.01,99.36,C,2026-10-23 14:18:47
+encuestas_full,t_calificacion_contenido_blogs_full,7,3,1,0.04,95.85,C,7,0.0,99.65,C,2026-12-03 20:22:15
+seguros_bolivar_full,t_proascol_casco_full,7,1,4,0.04,96.18,C,7,0.0,99.67,C,2026-11-24 15:59:59
+seguros_bolivar_full,t_siniestros_terremotoagosto2026_full,7,2,0,0.04,96.28,C,7,0.0,99.67,C,2026-09-25 18:45:17
+el_libertador_full,t_personas_solicitud_full,7,2,1,0.04,96.14,C,7,0.0,99.66,C,2026-12-01 19:17:07
+bienestar_seguros_bolivar_full,t_base_global_arl_historico_full,7,2,5,0.04,95.82,C,7,0.0,99.64,C,2026-10-06 16:44:10
+bienestar_seguros_bolivar_full,t_deuda_arl_full,7,1,1,0.04,95.93,C,7,0.0,99.65,C,2026-11-06 00:32:51
+contact_center_full,t_solicitudes_certificados_acceso_clientes_full,7,2,0,0.04,96.32,C,7,0.0,99.68,C,2026-06-30 13:22:03
+el_libertador_full,t_reintegros_pendientes_pago_full,7,1,2,0.04,96.21,C,7,0.0,99.67,C,2026-11-05 12:43:13
+bancaseguros_full,ta_avaluos_final_full,7,1,1,0.04,96.35,C,7,0.0,99.68,C,2026-11-06 22:55:47
+seguros_bolivar_full,t_control_expert_trialunit_full,6,2,4,0.03,96.45,C,516,0.29,73.57,A,2026-10-27 20:24:42
+seguros_bolivar_full,t_autos_deducibles_full,6,2,6,0.03,96.39,C,305,0.17,85.34,B,2026-11-13 14:29:38
+seguros_bolivar_full,t_control_facturacion_electronica_full,6,1,6,0.03,96.48,C,120,0.07,96.23,C,2026-09-10 15:25:50
+call_center_full,t_logs_analisis_transcripciones_experiencia_full,6,1,0,0.03,96.54,C,7,0.0,99.66,C,2026-10-15 16:02:54
+cartera_full,t_rastrillados_finanseguros_full,6,1,0,0.03,96.6,C,6,0.0,99.72,C,2026-12-01 12:03:23
+cien_cuadras_full,t_cc_usuarios_planes_immobiliarios_full,6,1,1,0.03,96.42,C,6,0.0,99.7,C,2026-11-06 00:02:32
+seguros_bolivar_full,t_flow360_interacciones_full,6,1,5,0.03,96.51,C,6,0.0,99.71,C,2026-12-02 21:16:03
+cien_cuadras_full,t_pre_estudio_libertador_full,6,1,2,0.03,96.57,C,6,0.0,99.72,C,2026-08-14 22:31:48
+seguros_bolivar_full,ta_tipo_endoso_full,5,3,3,0.03,97.5,C,400,0.22,79.66,A,2026-11-11 14:54:43
+el_libertador_full,t_polizas_tomadores_full,5,2,5,0.03,97.29,C,365,0.2,81.15,B,2026-09-02 19:20:53
+bienestar_seguros_bolivar_full,t_asignacion_usuarios_celulas_procesos_full,5,2,1,0.03,96.78,C,244,0.14,88.16,B,2026-07-10 21:52:49
+seguros_bolivar_full,t_cotizaciones_detalles_full,5,1,1,0.03,96.96,C,149,0.08,92.46,B,2026-08-13 19:43:58
+el_libertador_full,t_primas_mes_actual_full,5,1,1,0.03,97.34,C,146,0.08,92.71,B,2026-07-17 18:47:11
+el_libertador_full,t_primas_diario_full,5,2,0,0.03,97.32,C,73,0.04,97.47,C,2026-10-22 14:15:35
+el_libertador_full,t_conversaciones_victoria_full,5,1,1,0.03,96.93,C,61,0.03,97.51,C,2026-11-05 21:33:13
+bancaservicios_data_full,t_clientes_vigentes_bancaservicios_full,5,2,0,0.03,96.8,C,41,0.02,98.38,C,2026-09-29 03:38:20
+davivienda_full,buro_ingresos_empleo_mareigua_full,5,1,0,0.03,96.65,C,39,0.02,98.42,C,2026-11-05 13:00:32
+el_libertador_full,t_estado_siniestros_arrendamiento_full,5,1,5,0.03,97.06,C,30,0.02,98.68,C,2026-08-31 23:27:53
+jelpit_full,t_pagos_usuarios_full,5,2,4,0.03,97.26,C,11,0.01,99.47,C,2026-12-04 21:02:03
+financiero_seguros_bolivar_full,t_cuenta_inscrita_full,5,1,0,0.03,96.98,C,9,0.01,99.55,C,2026-08-20 14:45:16
+el_libertador_full,t_novedades_cierres_mensual_full,5,1,0,0.03,97.14,C,5,0.0,99.78,C,2026-08-24 17:23:03
+bienestar_seguros_bolivar_full,t_consolidado_citas_ips_habilitadas_full,5,1,0,0.03,96.86,C,5,0.0,99.76,C,2026-09-30 20:26:56
+bienestar_seguros_bolivar_full,t_radicacion_incapacidades_arl_full,5,2,0,0.03,97.39,C,5,0.0,99.79,C,2026-11-18 20:30:57
+financiero_seguros_bolivar_full,t_ordenes_expedientes_full,5,1,5,0.03,97.19,C,5,0.0,99.78,C,2026-08-04 13:48:17
+bancaseguros_full,t_endosos_nuevos_full,5,1,0,0.03,97.01,C,5,0.0,99.76,C,2026-08-03 19:52:05
+bancaseguros_full,t_riesgos_full,5,1,0,0.03,97.42,C,5,0.0,99.8,C,2026-08-03 19:51:29
+seguros_bolivar_full,t_actividades_bienestar_gh_full,5,1,1,0.03,96.75,C,5,0.0,99.75,C,2026-10-13 16:56:43
+seguros_bolivar_full,t_ordenes_pago_siniestros_full,5,1,0,0.03,97.21,C,5,0.0,99.79,C,2026-09-30 12:53:32
+financiero_seguros_bolivar_full,t_siniestros_full,5,2,4,0.03,97.47,C,5,0.0,99.81,C,2026-10-26 22:14:19
+seguros_bolivar_full,t_siniestros_control_tecnico_full,5,2,2,0.03,97.44,C,5,0.0,99.81,C,2026-10-26 22:21:30
+seguros_bolivar_full,t_produccion_portal_aliados_v2_full,5,1,0,0.03,97.37,C,5,0.0,99.79,C,2026-09-11 01:30:50
+bancaseguros_full,comercial_t_ofic_sinergia_full,5,1,0,0.03,96.73,C,5,0.0,99.74,C,2026-08-03 19:51:42
+bancaseguros_full,comercial_t_metas_dv_enriq_full,5,1,0,0.03,96.7,C,5,0.0,99.74,C,2026-08-03 19:51:36
+bienestar_seguros_bolivar_full,t_pagos_tronador_sisalud_arl_salud_full,5,1,0,0.03,97.24,C,5,0.0,99.79,C,2026-10-30 20:29:55
+operaciones_log_fac_full,t_control_renovaciones_automaticas_full,5,1,0,0.03,96.91,C,5,0.0,99.76,C,2026-11-30 14:50:16
+financiero_seguros_bolivar_full,t_ordenes_de_pago_anuladas_full,5,1,5,0.03,97.16,C,5,0.0,99.78,C,2026-08-04 13:48:17
+seguros_bolivar_full,agent_schedules_detail_full,5,1,4,0.03,96.63,C,5,0.0,99.74,C,2026-06-26 21:32:17
+seguros_bolivar_full,t_comisiones_poliza_principal_full,5,2,2,0.03,96.83,C,5,0.0,99.75,C,2026-10-08 22:08:20
+bancaseguros_full,t_endosos_renovaciones_full,5,1,0,0.03,97.03,C,5,0.0,99.77,C,2026-08-03 19:51:44
+seguros_bolivar_full,t_historico_terceros_cambios_autorizacion_full,5,2,2,0.03,97.09,C,5,0.0,99.77,C,2026-07-02 19:43:49
+el_libertador_full,t_mensajes_conversaciones_infobip_full,5,1,2,0.03,97.11,C,5,0.0,99.77,C,2026-11-11 18:40:19
+bancaseguros_full,comercial_t_cod_age_dav_ofi_full,5,1,0,0.03,96.68,C,5,0.0,99.74,C,2026-08-03 19:51:32
+bienestar_seguros_bolivar_full,t_consolidado_facturacion_arl_full,5,1,3,0.03,96.88,C,5,0.0,99.76,C,2026-09-16 21:58:16
+ops_datacloud_full,t_encuestas_servicio_full,4,1,0,0.02,97.74,C,1144,0.64,61.42,A,2026-10-13 14:46:00
+davivienda_full,apertura_cuentas_ahco_full,4,2,1,0.02,97.52,C,758,0.42,68.66,A,2026-12-04 19:16:38
+contact_center_full,t_asistencia_alertas_citas_servicio_full,4,1,0,0.02,97.54,C,364,0.2,81.36,B,2026-09-23 20:03:38
+encuestas_full,t_casos_gestion_closetheloop_full,4,2,4,0.02,97.6,C,307,0.17,85.17,B,2026-11-05 20:02:14
+seguros_bolivar_full,t_siniestros_movilidad_full,4,1,0,0.02,97.97,C,172,0.1,91.85,B,2026-07-23 13:06:51
+cien_cuadras_full,t_avaluos_full,4,1,0,0.02,97.56,C,158,0.09,92.03,B,2026-09-04 14:20:28
+bienestar_seguros_bolivar_full,t_consolidado_facturacion_salud_full,4,1,3,0.02,97.66,C,132,0.07,93.94,B,2026-09-16 17:03:25
+capitalizadora_full,t_clientes_por_titulo_capitalizadora_full,4,2,0,0.02,97.62,C,77,0.04,97.35,C,2026-12-03 15:25:19
+bienestar_seguros_bolivar_full,t_base_pagos_ips_gomedysis_full,4,1,1,0.02,97.58,C,51,0.03,98.01,C,2026-11-17 14:53:26
+talento_humano_full,t_planes_vacaciones_full,4,2,3,0.02,97.84,C,29,0.02,98.74,C,2026-08-06 21:20:03
+bancaservicios_data_full,vigentes_bancaservicios_full,4,3,2,0.02,98.07,C,29,0.02,98.76,C,2026-06-25 21:59:08
+bienestar_seguros_bolivar_full,t_servicios_doctoraki_full,4,2,0,0.02,97.94,C,28,0.02,98.81,C,2026-12-03 15:25:28
+el_libertador_full,t_llamadas_salientes_itbx_full,4,1,1,0.02,97.78,C,11,0.01,99.46,C,2026-11-26 20:19:25
+bienestar_seguros_bolivar_full,t_informe_gestion_casos_arl_full,4,3,0,0.02,97.76,C,10,0.01,99.5,C,2026-07-10 15:35:27
+bienestar_seguros_bolivar_full,t_rips_data_recien_nacidos_full,4,2,1,0.02,97.92,C,6,0.0,99.73,C,2026-09-18 13:22:02
+bienestar_seguros_bolivar_full,t_rips_data_consultas_full,4,2,1,0.02,97.9,C,6,0.0,99.73,C,2026-09-18 13:22:02
+jelpit_full,t_conjuntos_usuarios_full,4,1,4,0.02,97.64,C,6,0.0,99.71,C,2026-12-01 14:18:19
+seguros_bolivar_full,t_ordenes_pago_concepto_full,4,1,1,0.02,97.8,C,4,0.0,99.83,C,2026-08-11 15:54:03
+financiero_seguros_bolivar_full,ta_ramos_contables_full,4,1,4,0.02,98.03,C,4,0.0,99.85,C,2026-08-04 13:49:22
+seguros_bolivar_full,terceros_medios_comunicacion_calidad_agrupado_SFC_full,4,1,2,0.02,98.05,C,4,0.0,99.85,C,2026-12-02 20:55:11
+seguros_bolivar_full,t_recaudo_portal_aliados_v2_full,4,1,0,0.02,97.86,C,4,0.0,99.83,C,2026-09-11 01:30:50
+seguros_bolivar_full,t_otorgados_prestamos_full,4,1,1,0.02,97.82,C,4,0.0,99.83,C,2026-11-23 15:16:24
+servicio_seguros_bolivar_full,t_tiempos_atencion_quejas_full,4,1,1,0.02,97.99,C,4,0.0,99.84,C,2026-11-30 21:18:09
+financiero_seguros_bolivar_full,t_reservas_full,4,2,4,0.02,97.88,C,4,0.0,99.83,C,2026-08-03 13:23:05
+seguros_bolivar_full,t_tienda_seguros_datos_comprador_soat_full,4,1,0,0.02,98.01,C,4,0.0,99.84,C,2026-08-25 16:08:43
+seguros_bolivar_full,t_contabilidad_intermediarios_full,4,1,1,0.02,97.68,C,4,0.0,99.82,C,2026-10-29 16:17:28
+bienestar_seguros_bolivar_full,t_empresas_bean_full,4,2,0,0.02,97.72,C,4,0.0,99.82,C,2026-10-27 20:53:48
+el_libertador_full,t_conversaciones_infobip_full,4,1,1,0.02,97.7,C,4,0.0,99.82,C,2026-11-10 23:17:15
+cien_cuadras_full,t_contenido_multimedia_inmuebles_activos_full,3,1,3,0.02,98.56,C,1164,0.65,60.78,A,2026-07-08 16:40:33
+ops_datacloud_full,t_inventario_encuestas_motores_full,3,1,0,0.02,98.71,C,783,0.44,66.51,A,2026-10-13 14:43:19
+seguros_bolivar_full,t_autos_riesgos_endosos_historico_full,3,2,1,0.02,98.37,C,749,0.42,69.08,A,2026-11-20 03:06:04
+jelpit_full,t_transacciones_conjuntos_full,3,1,1,0.02,99.02,C,655,0.37,71.02,A,2026-11-11 21:01:48
+seguros_bolivar_full,t_control_expert_conciliatoryunit_full,3,2,1,0.02,98.57,C,513,0.29,73.86,A,2026-11-18 21:54:08
+cien_cuadras_full,t_inmuebles_reportados_full,3,2,1,0.02,98.7,C,391,0.22,79.88,A,2026-07-06 22:36:29
+davivienda_full,t_contactabilidad_superbase_emp_full,3,2,1,0.02,98.54,C,207,0.12,89.55,B,2026-12-03 15:47:27
+seguros_bolivar_full,movimiento_reaseguros_full,3,1,0,0.02,98.22,C,112,0.06,96.56,C,2026-09-04 20:21:05
+financiero_seguros_bolivar_full,t_sim_c2990163_full,3,1,2,0.02,98.94,C,60,0.03,97.64,C,2026-10-20 19:51:26
+seguros_bolivar_full,t_clientes_vigentes_SFC_full,3,1,3,0.02,98.51,C,45,0.03,98.31,C,2026-08-26 20:41:43
+seguros_bolivar_full,t_clientes_vigentes_SFC_JUR_full,3,1,2,0.02,98.48,C,45,0.03,98.26,C,2026-08-26 20:42:09
+seguros_bolivar_full,t_clientes_vigentes_SFC_NAT_full,3,1,2,0.02,98.5,C,45,0.03,98.28,C,2026-08-26 20:42:09
+seguros_bolivar_full,sim_terceros_calidad_detalle_SFC_full,3,2,0,0.02,98.25,C,17,0.01,99.13,C,2026-09-23 19:28:04
+seguros_bolivar_full,terceros_naturales_calidad_detalle_SFC_full,3,1,1,0.02,99.1,C,17,0.01,99.16,C,2026-08-26 20:45:12
+empresas_full,t_riesgo_mapas_pymes_full,3,1,3,0.02,98.87,C,10,0.01,99.54,C,2026-11-10 17:18:38
+davivienda_full,vw_blvr_con_individuos_pj_contactabilidad_full,3,2,0,0.02,99.11,C,9,0.01,99.58,C,2026-06-25 18:49:15
+bienestar_seguros_bolivar_full,t_rips_data_hospitalizaciones_full,3,2,1,0.02,98.88,C,5,0.0,99.8,C,2026-09-18 13:22:02
+bienestar_seguros_bolivar_full,t_rips_data_medicamentos_full,3,2,1,0.02,98.9,C,5,0.0,99.81,C,2026-09-18 13:22:02
+call_center_full,t_rendimientos_por_usuario_grupo_full,3,1,0,0.02,98.8,C,5,0.0,99.8,C,2026-08-03 19:55:34
+bienestar_seguros_bolivar_full,t_rips_data_otros_servicios_full,3,2,1,0.02,98.91,C,5,0.0,99.81,C,2026-09-18 13:22:02
+seguros_bolivar_full,t_beneficiarios_porcentaje_full,3,1,0,0.02,98.39,C,4,0.0,99.82,C,2026-08-03 19:55:42
+talento_humano_full,t_regla_primas_agencia_full,3,2,1,0.02,98.76,C,4,0.0,99.83,C,2026-10-08 15:16:23
+seguros_bolivar_full,t_anuladas_colectivas_full,3,1,0,0.02,98.31,C,3,0.0,99.87,C,2026-08-03 19:57:41
+bienestar_seguros_bolivar_full,t_info_glosas_arl_full,3,1,0,0.02,98.67,C,3,0.0,99.9,C,2026-09-23 16:36:14
+bancaseguros_full,comercial_t_cod_loc_asesor_full,3,1,0,0.02,98.11,C,3,0.0,99.85,C,2026-08-03 19:52:32
+seguros_bolivar_full,t_actualizadas_transmasivo_full,3,1,0,0.02,98.28,C,3,0.0,99.87,C,2026-08-03 19:57:30
+seguros_bolivar_full,terceros_juridicos_calidad_agrupado_SFC_full,3,1,1,0.02,99.06,C,3,0.0,99.93,C,2026-12-02 20:55:10
+contact_center_full,t_asistencia_recursos_de_servicio_full,3,1,0,0.02,98.34,C,3,0.0,99.87,C,2026-08-03 19:57:03
+bancaseguros_full,comercial_t_metas_ofi_enriq_full,3,1,0,0.02,98.14,C,3,0.0,99.86,C,2026-08-03 19:53:48
+bienestar_seguros_bolivar_full,t_centros_trabajo_bean_full,3,2,0,0.02,98.45,C,3,0.0,99.88,C,2026-10-28 14:37:54
+seguros_bolivar_full,t_actualizadas_rc_pasajeros_full,3,1,0,0.02,98.27,C,3,0.0,99.87,C,2026-08-03 19:57:20
+procesos_administrativos_full,t_consumos_casino_historico_full,3,1,0,0.02,98.53,C,3,0.0,99.89,C,2026-08-03 19:57:12
+bancaseguros_full,comercial_t_rango_com_ase_full,3,1,0,0.02,98.19,C,3,0.0,99.86,C,2026-08-03 19:54:25
+cartera_full,t_reporte_conciliacion_cartera_autos_mensual_full,3,1,0,0.02,98.82,C,3,0.0,99.91,C,2026-08-03 19:57:17
+seguros_bolivar_full,t_tienda_seguros_emisiones_polizas_soat_full,3,1,0,0.02,98.99,C,3,0.0,99.92,C,2026-08-03 19:57:22
+servicio_seguros_bolivar_full,t_fuerza_ventas_track_full,3,1,0,0.02,98.65,C,3,0.0,99.9,C,2026-08-03 19:56:01
+seguros_bolivar_full,t_tienda_seguros_agente_simon_full,3,1,0,0.02,98.97,C,3,0.0,99.92,C,2026-08-03 19:55:06
+el_libertador_full,t_conversaciones_victoria_metricas_full,3,1,2,0.02,98.59,C,3,0.0,99.89,C,2026-09-23 19:37:03
+talento_humano_full,t_empleados_activos_full,3,1,0,0.02,98.64,C,3,0.0,99.89,C,2026-10-26 18:57:13
+bancaseguros_full,comercial_t_proy_ind_bol_full,3,1,0,0.02,98.16,C,3,0.0,99.86,C,2026-08-03 19:52:46
+contact_center_full,t_solicitudes_retiro_titulos_acceso_clientes_full,3,1,0,0.02,98.96,C,3,0.0,99.92,C,2026-09-23 14:36:46
+seguros_bolivar_full,sim_terceros_calidad_agrupado_SFC_full,3,1,1,0.02,98.24,C,3,0.0,99.86,C,2026-12-02 20:55:11
+seguros_bolivar_full,indemsalud_imagine_full,3,1,0,0.02,98.21,C,3,0.0,99.86,C,2026-08-03 19:55:08
+asistencia_bolivar_full,t_candados_full,3,1,0,0.02,98.42,C,3,0.0,99.88,C,2026-08-03 19:56:19
+call_center_full,t_rendimientos_colas_grupo_full,3,1,0,0.02,98.79,C,3,0.0,99.91,C,2026-08-03 19:55:37
+seguros_bolivar_full,t_reporte_evento_proteccion_tarjeta_full,3,1,0,0.02,98.83,C,3,0.0,99.91,C,2026-08-03 19:54:53
+seguros_bolivar_full,ajustev_full,3,1,0,0.02,98.08,C,3,0.0,99.85,C,2026-08-03 19:57:24
+seguros_bolivar_full,t_agente_correos_full,3,1,1,0.02,98.3,C,3,0.0,99.87,C,2026-11-06 03:13:07
+seguros_bolivar_full,t_transformada_celulares_full,3,1,0,0.02,99.03,C,3,0.0,99.92,C,2026-08-03 19:55:49
+talento_humano_full,t_ingresos_sedes_full,3,2,1,0.02,98.68,C,3,0.0,99.9,C,2026-07-03 13:41:49
+operaciones_log_fac_full,t_sector_estructural_full,3,1,0,0.02,98.93,C,3,0.0,99.92,C,2026-08-03 19:57:10
+seguros_bolivar_full,t_candidatos_colectivas_autos_full,3,1,0,0.02,98.44,C,3,0.0,99.88,C,2026-08-03 19:57:38
+bancaseguros_full,comercial_t_puntos_comdavi_full,3,1,0,0.02,98.17,C,3,0.0,99.86,C,2026-08-03 19:52:58
+seguros_bolivar_full,automas_full,3,1,0,0.02,98.1,C,3,0.0,99.85,C,2026-08-03 19:57:36
+seguros_bolivar_full,t_registro_terceros_full,3,1,1,0.02,98.74,C,3,0.0,99.9,C,2026-09-25 16:32:45
+bancaseguros_full,t_emisiones_allianz_full,3,1,0,0.02,98.62,C,3,0.0,99.89,C,2026-08-03 19:53:03
+call_center_full,t_rendimiento_colas_usuarios_grupo_full,3,1,0,0.02,98.77,C,3,0.0,99.91,C,2026-08-03 19:55:31
+bienestar_seguros_bolivar_full,t_logcambios_bean_full,3,2,0,0.02,98.73,C,3,0.0,99.9,C,2026-10-28 19:46:31
+bienestar_seguros_bolivar_full,t_trabajadores_bean_full,3,2,0,0.02,99.0,C,3,0.0,99.92,C,2026-10-28 14:58:53
+encuestas_full,t_detalle_recomendacion_encuestas_sb_full,3,1,0,0.02,98.6,C,3,0.0,99.89,C,2026-08-03 19:55:39
+bancaseguros_full,comercial_t_metas_informado_full,3,1,0,0.02,98.13,C,3,0.0,99.85,C,2026-08-03 19:54:06
+seguros_bolivar_full,terceros_naturales_calidad_agrupado_SFC_full,3,1,1,0.02,99.08,C,3,0.0,99.93,C,2026-12-02 20:55:09
+ops_datacloud_full,t_campanas_salesforce_full,3,1,0,0.02,98.4,C,3,0.0,99.88,C,2026-07-30 00:49:00
+contact_center_full,t_asistencia_orden_de_trabajo_linea_elementos_full,3,1,0,0.02,98.33,C,3,0.0,99.87,C,2026-08-03 19:57:05
+bancaseguros_full,t_retiros_protegidos_full,3,1,0,0.02,98.85,C,3,0.0,99.91,C,2026-08-03 19:52:14
+bienestar_seguros_bolivar_full,t_autoliquidaciones_bean_full,3,2,0,0.02,98.36,C,3,0.0,99.88,C,2026-10-28 15:44:18
+seguros_bolivar_full,terceros_estados_financieros_calidad_agrupado_SFC_full,3,1,1,0.02,99.05,C,3,0.0,99.93,C,2026-12-02 20:55:12
+bienestar_seguros_bolivar_full,t_cierres_pagos_full,3,1,1,0.02,98.47,C,3,0.0,99.88,C,2026-11-16 21:16:07
+google_analytics_full,t_eventos_ciencuadras_full,2,2,1,0.01,99.2,C,2333,1.31,46.78,A,2026-07-22 17:19:18
+talento_humano_full,t_personas_full,2,1,0,0.01,99.29,C,927,0.52,63.09,A,2026-08-21 15:02:19
+talento_humano_full,t_contratos_pipol_full,2,1,0,0.01,99.18,C,909,0.51,64.63,A,2026-12-01 13:53:26
+seguros_bolivar_full,t_terceros_restringidos_full,2,2,0,0.01,99.45,C,259,0.15,87.03,B,2026-07-06 17:22:12
+operaciones_log_fac_full,t_usuarios_activos_proyectos_obra_full,2,1,0,0.01,99.47,C,248,0.14,87.89,B,2026-08-21 15:08:13
+seguros_bolivar_full,t_agentes_comision_full,2,1,2,0.01,99.14,C,236,0.13,88.7,B,2026-10-26 15:53:09
+contact_center_full,t_seguimiento_leads_mercadeo_full,2,1,0,0.01,99.4,C,180,0.1,91.46,B,2026-07-09 14:05:18
+el_libertador_full,t_primas_solicitud_full,2,1,0,0.01,99.31,C,158,0.09,92.12,B,2026-09-01 21:02:47
+seguros_bolivar_full,t_tienda_seguros_soat_full,2,1,0,0.01,99.46,C,135,0.08,93.72,B,2026-07-26 05:25:09
+bienestar_seguros_bolivar_full,t_radicaciones_salud_full,2,1,0,0.01,99.35,C,130,0.07,94.01,B,2026-06-12 16:29:57
+golden_records_full,t_interacciones_contacto_full,2,1,0,0.01,99.24,C,30,0.02,98.69,C,2026-07-22 19:31:15
+seguros_bolivar_full,t_proyectos_generales_obra_al_dia_full,2,1,2,0.01,99.34,C,27,0.02,98.84,C,2026-11-05 20:27:48
+el_libertador_full,t_historico_polizas_inmobiliarias_full,2,1,2,0.01,99.22,C,21,0.01,99.01,C,2026-11-13 22:19:57
+seguros_bolivar_full,terceros_juridicos_calidad_detalle_SFC_full,2,1,0,0.01,99.5,C,16,0.01,99.21,C,2026-08-26 20:43:21
+seguros_bolivar_full,terceros_estados_financieros_calidad_detalle_SFC_full,2,1,0,0.01,99.49,C,16,0.01,99.21,C,2026-08-26 20:43:23
+financiero_seguros_bolivar_full,t_concilio_movimientos_full,2,2,0,0.01,99.17,C,5,0.0,99.75,C,2026-06-10 14:25:11
+bienestar_seguros_bolivar_full,t_rips_data_urgencias_full,2,2,1,0.01,99.38,C,4,0.0,99.84,C,2026-09-18 13:22:02
+bienestar_seguros_bolivar_full,t_rips_data_procedimientos_full,2,2,1,0.01,99.37,C,4,0.0,99.84,C,2026-09-18 13:22:02
+cartera_full,t_reporte_general_cartera_flow_360_full,2,1,1,0.01,99.36,C,3,0.0,99.91,C,2026-11-29 05:45:28
+bienestar_seguros_bolivar_full,t_securitas_arl_mesadas_full,2,1,0,0.01,99.39,C,2,0.0,99.95,C,2026-10-29 17:29:28
+davivienda_full,t_canales_stratus_convenios_servicios_full,2,2,1,0.01,99.15,C,2,0.0,99.93,C,2026-12-03 15:47:27
+servicio_seguros_bolivar_full,t_fuerza_ventas_aprobaciones_full,2,1,0,0.01,99.21,C,2,0.0,99.94,C,2026-08-03 19:57:52
+seguros_bolivar_full,t_plataforma_referidos_pyme_logs_full,2,1,0,0.01,99.3,C,2,0.0,99.95,C,2026-06-17 01:55:39
+seguros_bolivar_full,t_suscripciones_notificacion_recaudos_full,2,1,0,0.01,99.43,C,2,0.0,99.95,C,2026-09-25 16:41:14
+talento_humano_full,t_horas_extras_full,2,2,2,0.01,99.23,C,2,0.0,99.94,C,2026-09-29 22:06:29
+seguros_bolivar_full,t_siniestros_movilidad_test_full,2,1,0,0.01,99.41,C,2,0.0,99.95,C,2026-06-16 15:20:14
+seguros_bolivar_full,t_maestra_consecuencias_clever_full,2,1,1,0.01,99.25,C,2,0.0,99.94,C,2026-11-17 15:58:15
+seguros_bolivar_full,t_agente_correos_actividad_full,2,1,0,0.01,99.13,C,2,0.0,99.93,C,2026-10-29 15:38:39
+seguros_bolivar_full,evento_factura_electronica_full,2,1,2,0.01,99.12,C,2,0.0,99.93,C,2026-09-10 15:28:22
+seguros_bolivar_full,t_contratos_polizas_responsabilidad_civil_full,2,1,0,0.01,99.19,C,2,0.0,99.94,C,2026-08-24 16:27:04
+el_libertador_full,t_procesos_juridicos_full,2,1,0,0.01,99.33,C,2,0.0,99.95,C,2026-08-12 21:19:48
+bienestar_seguros_bolivar_full,t_novedades_planillas_bean_full,2,2,0,0.01,99.26,C,2,0.0,99.94,C,2026-10-28 19:52:50
+operaciones_log_fac_full,t_ofi_fumigacion_2024_full,2,1,1,0.01,99.27,C,2,0.0,99.94,C,2026-12-01 14:20:48
+contact_center_full,t_oportunidades_forcemanager_full,2,1,2,0.01,99.28,C,2,0.0,99.95,C,2026-08-11 20:12:33
+seguros_bolivar_full,t_suscripciones_facturas_full,2,1,1,0.01,99.42,C,2,0.0,99.95,C,2026-09-30 21:30:25
+seguros_bolivar_full,t_terceros_contacto_full,2,2,0,0.01,99.44,C,2,0.0,99.95,C,2026-07-21 14:03:47
+operaciones_log_fac_full,t_usuarios_operaciones_full,2,1,2,0.01,99.48,C,2,0.0,99.96,C,2026-06-26 20:03:53
+seguros_bolivar_full,terremoto_problemas_20261009_full,2,1,1,0.01,99.51,C,2,0.0,99.96,C,2026-10-09 14:13:41
+bienestar_seguros_bolivar_full,t_cierres_pagos_impuestos_control_full,2,1,1,0.01,99.16,C,2,0.0,99.94,C,2026-11-17 21:06:07
+seguros_bolivar_full,t_control_reclamos_full,1,1,0,0.01,99.71,C,511,0.29,74.43,A,2026-10-27 19:53:01
+talento_humano_full,t_colaboradores_activos_full,1,1,1,0.01,99.69,C,408,0.23,78.76,A,2026-10-14 21:56:32
+cien_cuadras_full,t_leads_constructoras_crm_full,1,1,0,0.01,99.79,C,382,0.21,80.53,B,2026-08-19 14:11:55
+contact_center_full,t_asistencia_citas_servicio_full,1,1,0,0.01,99.57,C,361,0.2,82.37,B,2026-09-23 20:24:19
+asistencia_bolivar_full,t_oficinas_corporativas_190_230_full,1,1,0,0.01,99.84,C,225,0.13,88.96,B,2026-10-19 22:03:32
+davivienda_full,t_consolidado_campanias_full,1,1,1,0.01,99.7,C,214,0.12,89.2,B,2026-06-26 12:24:32
+cartera_full,t_transferencias_davivienda_full,1,1,0,0.01,99.98,C,201,0.11,89.89,B,2026-11-03 13:45:27
+contact_center_full,t_asistencia_estados_citas_servicio_full,1,1,0,0.01,99.58,C,181,0.1,91.15,B,2026-09-23 20:46:21
+contact_center_full,t_asistencia_casos_full,1,1,0,0.01,99.56,C,181,0.1,90.95,B,2026-09-23 20:15:30
+contact_center_full,t_asistencia_detalle_ofertas_de_trabajo_full,1,1,0,0.01,99.57,C,181,0.1,91.05,B,2026-09-23 20:39:57
+talento_humano_full,t_registros_onboarding_full,1,1,0,0.01,99.92,C,129,0.07,94.3,B,2026-08-25 16:07:08
+seguros_bolivar_full,t_pago_transacciones_detalle_full,1,1,1,0.01,99.84,C,118,0.07,96.5,C,2026-07-22 20:42:04
+seguros_bolivar_full,t_superbase_seguros_bolivar_full,1,1,0,0.01,99.96,C,20,0.01,99.06,C,2026-06-25 15:05:12
+davivienda_full,t_pqrs_davivienda_full,1,1,0,0.01,99.9,C,19,0.01,99.1,C,2026-08-10 13:47:34
+features_full,t_cliente_360_salesforce_full,1,1,0,0.01,99.65,C,13,0.01,99.34,C,2026-08-19 16:10:29
+seguros_bolivar_full,t_autos_inspecciones_full,1,1,1,0.01,99.59,C,8,0.0,99.58,C,2026-10-30 20:23:33
+davivienda_full,vw_blvr_con_individuos_pj_datos_basicos_full,1,1,0,0.01,100.0,C,7,0.0,99.69,C,2026-09-08 15:47:08
+seguros_bolivar_full,t_clientes_vigentes_arl_mora_full,1,1,0,0.01,99.68,C,6,0.0,99.7,C,2026-08-20 14:29:41
+seguros_bolivar_full,t_lista_restrictivas_full,1,1,1,0.01,99.8,C,6,0.0,99.71,C,2026-11-30 14:36:46
+el_libertador_full,t_recobro_cartera_full,1,1,0,0.01,99.91,C,3,0.0,99.9,C,2026-07-24 17:03:57
+capitalizadora_full,t_correccion_monetaria_capitalizadora_full,1,1,0,0.01,99.71,C,3,0.0,99.89,C,2026-08-03 15:47:04
+seguros_bolivar_full,t_datos_terceros_full,1,1,1,0.01,99.72,C,2,0.0,99.94,C,2026-06-22 21:55:42
+el_libertador_full,t_valor_primas_cierre_full,1,1,0,0.01,99.99,C,2,0.0,99.96,C,2026-07-31 16:15:55
+bienestar_seguros_bolivar_full,t_calificacion_origen_arl_full,1,1,1,0.01,99.6,C,2,0.0,99.93,C,2026-09-24 15:47:25
+seguros_bolivar_full,t_piloto_sfc_grupo_1_certificado_unificado_full,1,1,0,0.01,99.86,C,1,0.0,99.99,C,2026-08-25 16:09:28
+seguros_bolivar_full,t_piloto_sfc_siniestro_unificacion_transformada_full,1,1,0,0.01,99.89,C,1,0.0,99.99,C,2026-08-20 18:13:59
+bienestar_seguros_bolivar_full,t_cierres_pagos_liquidacion_control_full,1,1,0,0.01,99.64,C,1,0.0,99.97,C,2026-11-18 17:52:15
+seguros_bolivar_full,SOLICITUDESVIVIENDA1_20260901_full,1,1,0,0.01,99.51,C,1,0.0,99.96,C,2026-09-04 13:28:22
+davivienda_full,t_cob_evolucion_full,1,1,0,0.01,99.68,C,1,0.0,99.97,C,2026-07-14 14:34:51
+soluciones_bolivar_full,t_ciencuadras_interesados_inmuebles_full,1,1,0,0.01,99.62,C,1,0.0,99.97,C,2026-08-25 16:07:53
+procesos_administrativos_full,t_reservas_historico_full,1,1,0,0.01,99.93,C,1,0.0,99.99,C,2026-08-25 16:10:37
+talento_humano_full,t_eventos_contratos_full,1,1,0,0.01,99.78,C,1,0.0,99.98,C,2026-08-25 16:07:18
+soluciones_bolivar_full,t_ciencuadras_caracteristicas_inmuebles_full,1,1,0,0.01,99.62,C,1,0.0,99.97,C,2026-08-25 16:07:57
+asistencia_bolivar_full,t_calibracion_origen_servicios_asistencia_full,1,1,0,0.01,99.6,C,1,0.0,99.96,C,2026-10-19 21:51:15
+seguros_bolivar_full,t_piloto_sfc_grupo_1_certificado_full,1,1,0,0.01,99.85,C,1,0.0,99.99,C,2026-08-25 16:09:34
+seguros_bolivar_full,t_piloto_sfc_poliza_SOAT_full,1,1,0,0.01,99.87,C,1,0.0,99.99,C,2026-08-27 15:34:00
+seguros_bolivar_full,v_polizas_marca_cliente_cosporativo_full,1,1,0,0.01,99.99,C,1,0.0,100.0,C,2026-08-25 16:08:28
+bancaseguros_full,t_desembolsos_full,1,1,1,0.01,99.73,C,1,0.0,99.98,C,2026-09-09 15:40:26
+seguros_bolivar_full,t_riesgos_propiedad_full,1,1,0,0.01,99.94,C,1,0.0,100.0,C,2026-08-25 16:09:03
+operaciones_log_fac_full,t_clasificacion_unidades_proyectos_obra_full,1,1,0,0.01,99.64,C,1,0.0,99.97,C,2026-08-04 00:10:42
+seguros_bolivar_full,t_clientes_juridicos_vig_mes_full,1,1,1,0.01,99.67,C,1,0.0,99.97,C,2026-11-13 05:26:00
+seguros_bolivar_full,t_piloto_sfc_grupo_1_poliza_full,1,1,0,0.01,99.86,C,1,0.0,99.99,C,2026-08-25 16:09:25
+seguros_bolivar_full,SOLICITUDESVIVIENDA3_20260901_full,1,1,0,0.01,99.52,C,1,0.0,99.96,C,2026-09-04 13:28:45
+seguros_bolivar_full,numeracion_nota_ajuste_documento_soporte_full,1,1,0,0.01,99.54,C,1,0.0,99.96,C,2026-08-25 16:10:20
+seguros_bolivar_full,numeracion_documento_soporte_full,1,1,0,0.01,99.53,C,1,0.0,99.96,C,2026-08-25 16:10:23
+empresas_full,t_informacion_corporativa_emis_full,1,1,1,0.01,99.78,C,1,0.0,99.98,C,2026-07-30 15:34:54
+soluciones_bolivar_full,t_dr_aki_doctors_full,1,1,0,0.01,99.75,C,1,0.0,99.98,C,2026-08-25 16:07:40
+seguros_bolivar_full,t_campana_tratamiento_datos_comerciales_full,1,1,0,0.01,99.61,C,1,0.0,99.97,C,2026-08-25 16:10:07
+talento_humano_full,t_empleados_retirados_full,1,1,0,0.01,99.77,C,1,0.0,99.98,C,2026-08-25 16:07:21
+seguros_bolivar_full,t_piloto_sfc_grupo_1_unificacion_full,1,1,0,0.01,99.87,C,1,0.0,99.99,C,2026-08-25 16:09:18
+operaciones_log_fac_full,t_ofi_proyecto_pinturav2_cronograma_1ra_full,1,1,0,0.01,99.83,C,1,0.0,99.99,C,2026-08-25 16:10:43
+operaciones_log_fac_full,t_ofi_plantas_electricas_dav_2023_r1_criticidad_full,1,1,0,0.01,99.82,C,1,0.0,99.99,C,2026-08-25 16:10:46
+seguros_bolivar_full,t_cliente_portal_aliados_v2_full,1,1,0,0.01,99.66,C,1,0.0,99.97,C,2026-08-25 16:09:56
+seguros_bolivar_full,t_logs_conocimiento_cliente_full,1,1,0,0.01,99.81,C,1,0.0,99.98,C,2026-08-20 14:37:15
+soluciones_bolivar_full,t_dr_aki_seguimiento_citas_full,1,1,0,0.01,99.75,C,1,0.0,99.98,C,2026-08-25 16:07:34
+seguros_bolivar_full,documento_soporte_electronico_full,1,1,0,0.01,99.53,C,1,0.0,99.96,C,2026-08-25 16:10:26
+financiero_seguros_bolivar_full,t_provisiones_full,1,1,1,0.01,99.91,C,1,0.0,99.99,C,2026-08-24 21:11:28
+seguros_bolivar_full,t_autos_cotizaciones_davivienda_full,1,1,0,0.01,99.58,C,1,0.0,99.96,C,2026-08-13 13:15:14
+seguros_bolivar_full,t_piloto_sfc_siniestro_full,1,1,0,0.01,99.88,C,1,0.0,99.99,C,2026-08-25 16:09:21
+seguros_bolivar_full,t_tienda_seguros_datos_poliza_hogar_full,1,1,0,0.01,99.96,C,1,0.0,100.0,C,2026-08-25 16:08:39
+seguros_bolivar_full,t_cliente_portal_aliados_torres_guarin_full,1,1,0,0.01,99.66,C,1,0.0,99.97,C,2026-08-25 16:10:00
+talento_humano_full,t_nombramientos_full,1,1,0,0.01,99.81,C,1,0.0,99.98,C,2026-08-25 16:07:15
+soluciones_bolivar_full,t_dr_aki_appointments_full,1,1,0,0.01,99.74,C,1,0.0,99.98,C,2026-08-25 16:07:47
+contact_center_full,t_bitacora_agentes_whastapp_full,1,1,0,0.01,99.59,C,1,0.0,99.96,C,2026-09-23 20:56:15
+operaciones_log_fac_full,t_ofi_jardineria_davivienda_2024_full,1,1,0,0.01,99.82,C,1,0.0,99.98,C,2026-08-25 16:10:49
+soluciones_bolivar_full,t_ciencuadras_usuarios_full,1,1,0,0.01,99.63,C,1,0.0,99.97,C,2026-08-25 16:07:50
+salud_full,t_ips_full,1,1,0,0.01,99.79,C,1,0.0,99.98,C,2026-08-25 16:10:32
+seguros_bolivar_full,t_contratos_polizas_cumplimiento_full,1,1,0,0.01,99.7,C,1,0.0,99.97,C,2026-08-25 16:09:53
+operaciones_log_fac_full,t_ofi_proyecto_pinturav2_cronograma_2da_full,1,1,0,0.01,99.83,C,1,0.0,99.99,C,2026-08-25 16:10:40
+seguros_bolivar_full,t_agente_correos_hilo_full,1,1,0,0.01,99.55,C,1,0.0,99.96,C,2026-10-30 21:25:23
+talento_humano_full,t_colaboradores_ausentes_full,1,1,1,0.01,99.69,C,1,0.0,99.97,C,2026-08-06 17:14:22
+salud_full,t_siniestros_full,1,1,0,0.01,99.94,C,1,0.0,100.0,C,2026-10-26 22:14:19
+seguros_bolivar_full,t_tienda_seguros_info_terceros_full,1,1,0,0.01,99.97,C,1,0.0,100.0,C,2026-08-25 16:08:36
+salud_full,t_anexos_polizas_full,1,1,0,0.01,99.56,C,1,0.0,99.96,C,2026-08-25 16:10:34
+seguros_bolivar_full,t_solicitudes_pago_indemnizaciones_full,1,1,0,0.01,99.95,C,1,0.0,100.0,C,2026-08-25 16:08:46
+talento_humano_full,t_registros_desvinculacion_full,1,1,0,0.01,99.92,C,1,0.0,99.99,C,2026-08-25 16:07:11
+seguros_bolivar_full,t_piloto_sfc_siniestro_unificacion_full,1,1,0,0.01,99.89,C,1,0.0,99.99,C,2026-08-25 16:09:10
+seguros_bolivar_full,t_tienda_seguros_soat_v2_full,1,1,0,0.01,99.98,C,1,0.0,100.0,C,2026-07-24 20:29:22
+operaciones_log_fac_full,t_cargos_fijos_banca_full,1,1,0,0.01,99.61,C,1,0.0,99.97,C,2026-10-06 03:53:55
+bienestar_seguros_bolivar_full,t_pagos_duplicados_arl_full,1,1,0,0.01,99.85,C,1,0.0,99.99,C,2026-09-23 16:53:10
+talento_humano_full,t_liquidacion_comisiones_intermediarios_full,1,1,0,0.01,99.8,C,1,0.0,99.98,C,2026-09-03 13:51:57
+seguros_bolivar_full,t_resultados_transcripciones_IA_agr_full,1,1,0,0.01,99.93,C,1,0.0,99.99,C,2026-09-29 18:36:09
+soluciones_bolivar_full,t_dr_aki_doctor_availability_full,1,1,0,0.01,99.74,C,1,0.0,99.98,C,2026-08-25 16:07:44
+soluciones_bolivar_full,t_dr_aki_usuarios_full,1,1,0,0.01,99.76,C,1,0.0,99.98,C,2026-08-25 16:07:30
+seguros_bolivar_full,t_clientes_datacredito_envio_historico_full,1,1,1,0.01,99.67,C,1,0.0,99.97,C,2026-09-30 16:56:48
+seguros_bolivar_full,t_tienda_seguros_recaudos_full,1,1,0,0.01,99.97,C,1,0.0,100.0,C,2026-08-25 16:08:34
+salud_full,t_prestaciones_full,1,1,0,0.01,99.9,C,1,0.0,99.99,C,2026-08-25 16:10:29
+seguros_bolivar_full,SOLICITUDESVIVIENDA2_20260901_full,1,1,0,0.01,99.52,C,1,0.0,99.96,C,2026-09-04 13:28:34
+bienestar_seguros_bolivar_full,t_actividades_siniestros_arl_full,1,1,0,0.01,99.55,C,1,0.0,99.96,C,2026-11-03 16:26:13
+operaciones_log_fac_full,t_detalle_movimientos_actividades_pqr_full,1,1,1,0.01,99.73,C,1,0.0,99.98,C,2026-06-25 20:38:20
+davivienda_full,t_cliente_empresa_full,1,1,1,0.01,99.65,C,1,0.0,99.97,C,2026-07-23 20:46:22
+bienestar_seguros_bolivar_full,t_siniestros_retoma_arl_full,1,1,0,0.01,99.95,C,1,0.0,100.0,C,2026-11-03 16:01:32
+bienestar_seguros_bolivar_full,t_cierre_medico_caso_arl_full,1,1,0,0.01,99.63,C,1,0.0,99.97,C,2026-11-05 03:26:54
+seguros_bolivar_full,t_piloto_sfc_siniestro_SOAT_full,1,1,0,0.01,99.88,C,1,0.0,99.99,C,2026-08-27 15:32:04
+talento_humano_full,t_empleados_auxilios_full,1,1,0,0.01,99.76,C,1,0.0,99.98,C,2026-08-25 16:07:24
+seguros_bolivar_full,t_datos_sismo_celulares_correos_experian_full,1,1,0,0.01,99.72,C,1,0.0,99.98,C,2026-08-14 23:07:36
+bancaseguros_full,t_emision_renovacion_full,0,0,0,0.0,100.0,C,1806,1.01,52.17,A,
+bancaseguros_full,t_endosos_autos_full,0,0,0,0.0,100.0,C,892,0.5,65.63,A,
+jelpit_full,t_pagos_transacciones_full,0,0,0,0.0,100.0,C,693,0.39,70.28,A,
+talento_humano_full,t_lineas_mando_pipol_full,0,0,0,0.0,100.0,C,589,0.33,72.02,A,
+operaciones_log_fac_full,t_sedes_clientes_facilities_full,0,0,0,0.0,100.0,C,548,0.31,72.98,A,
+cien_cuadras_full,t_historial_estado_posible_cliente_full,0,0,0,0.0,100.0,C,487,0.27,74.98,A,
+cien_cuadras_full,t_leads_zoho_ciencuadras_full,0,0,0,0.0,100.0,C,487,0.27,75.25,A,
+seguros_bolivar_full,t_cancelacion_full,0,0,0,0.0,100.0,C,484,0.27,75.52,A,
+cien_cuadras_full,t_inmobiliarias_planes_full,0,0,0,0.0,100.0,C,451,0.25,77.34,A,
+talento_humano_full,t_contratos_saghi_historico_full,0,0,0,0.0,100.0,C,435,0.24,77.58,A,
+seguros_bolivar_full,ta_agentes_novedades_full,0,0,0,0.0,100.0,C,427,0.24,78.06,A,
+seguros_bolivar_full,ta_agencias_novedades_full,0,0,0,0.0,100.0,C,427,0.24,77.82,A,
+el_libertador_full,t_perfilador_full,0,0,0,0.0,100.0,C,413,0.23,78.53,A,
+talento_humano_full,ta_unidades_negocio_full,0,0,0,0.0,100.0,C,384,0.22,80.31,B,
+operaciones_log_fac_full,t_inventario_equipos_aires_acondicionados_full,0,0,0,0.0,100.0,C,369,0.21,80.95,B,
+el_libertador_full,t_gestion_siniestros_full,0,0,0,0.0,100.0,C,364,0.2,81.56,B,
+operaciones_log_fac_full,t_inventario_equipos_plantas_electricas_full,0,0,0,0.0,100.0,C,362,0.2,81.76,B,
+operaciones_log_fac_full,t_inventario_equipos_ups_full,0,0,0,0.0,100.0,C,362,0.2,81.97,B,
+bienestar_seguros_bolivar_full,t_movimientos_siniestros_arl_full,0,0,0,0.0,100.0,C,362,0.2,82.17,B,
+el_libertador_full,t_participantes_siniestros_full,0,0,0,0.0,100.0,C,360,0.2,82.77,B,
+ops_datacloud_full,t_campanas_forcemanager_full,0,0,0,0.0,100.0,C,360,0.2,82.57,B,
+el_libertador_full,t_usuarios_huella_full,0,0,0,0.0,100.0,C,360,0.2,82.98,B,
+el_libertador_full,t_codigos_resultados_estudios_full,0,0,0,0.0,100.0,C,335,0.19,83.94,B,
+talento_humano_full,t_ausencias_colaboradores_full,0,0,0,0.0,100.0,C,280,0.16,85.83,B,
+seguros_bolivar_full,t_usos_paquetes_bancaservicios_full,0,0,0,0.0,100.0,C,277,0.16,86.14,B,
+el_libertador_full,t_primas_full,0,0,0,0.0,100.0,C,275,0.15,86.3,B,
+seguros_bolivar_full,t_paquetes_vigentes_bancaservicios_full,0,0,0,0.0,100.0,C,256,0.14,87.32,B,
+seguros_bolivar_full,t_terceros_restringidos_con_davivienda_full,0,0,0,0.0,100.0,C,256,0.14,87.46,B,
+seguros_bolivar_full,t_ventas_paquetes_bancaservicios_full,0,0,0,0.0,100.0,C,256,0.14,87.61,B,
+seguros_bolivar_full,t_autos_motor_tarifa_full,0,0,0,0.0,100.0,C,187,0.1,90.64,B,
+davivienda_full,t_credito_full,0,0,0,0.0,100.0,C,187,0.1,90.75,B,
+seguros_bolivar_full,t_variables_emision_agro_full,0,0,0,0.0,100.0,C,182,0.1,90.85,B,
+seguros_bolivar_full,t_detalles_salud_full,0,0,0,0.0,100.0,C,180,0.1,91.26,B,
+talento_humano_full,xplora_cursos_territorium_full,0,0,0,0.0,100.0,C,179,0.1,91.56,B,
+cartera_full,t_registro_recibos_full,0,0,0,0.0,100.0,C,175,0.1,91.75,B,
+bancaseguros_full,t_endosos_full,0,0,0,0.0,100.0,C,135,0.08,93.41,B,
+seguros_bolivar_full,t_tienda_seguros_reglas_motor_soat_full,0,0,0,0.0,100.0,C,133,0.07,93.87,B,
+seguros_bolivar_full,t_tienda_seguros_consulta_soat_full,0,0,0,0.0,100.0,C,133,0.07,93.79,B,
+seguros_bolivar_full,t_traza_servicio_marcas_full,0,0,0,0.0,100.0,C,129,0.07,94.37,B,
+bancaseguros_full,t_pagos_notificacion_salud_su_medida_full,0,0,0,0.0,100.0,C,129,0.07,94.23,B,
+talento_humano_full,t_inventario_general_full,0,0,0,0.0,100.0,C,129,0.07,94.16,B,
+capa_aplicaciones_full,t_logs_chatbot_soat_full,0,0,0,0.0,100.0,C,128,0.07,95.16,C,
+operaciones_log_fac_full,t_estado_firma_electronica_full,0,0,0,0.0,100.0,C,128,0.07,94.88,B,
+seguros_bolivar_full,ta_tipo_usuario_simon_web_full,0,0,0,0.0,100.0,C,128,0.07,95.95,C,
+operaciones_log_fac_full,t_seguimiento_siniestros_patrimoniales_full,0,0,0,0.0,100.0,C,128,0.07,95.74,C,
+bienestar_seguros_bolivar_full,t_radicaciones_arl_full,0,0,0,0.0,100.0,C,128,0.07,95.45,C,
+bienestar_seguros_bolivar_full,t_inconsistencias_facturas_full,0,0,0,0.0,100.0,C,128,0.07,95.02,B,
+talento_humano_full,t_tickets_sofi_full,0,0,0,0.0,100.0,C,128,0.07,95.81,C,
+servicio_seguros_bolivar_full,t_estados_devoluciones_indemnizaciones_full,0,0,0,0.0,100.0,C,128,0.07,94.95,B,
+talento_humano_full,t_activos_devoluciones_full,0,0,0,0.0,100.0,C,128,0.07,94.45,B,
+financiero_seguros_bolivar_full,t_transacciones_proveedores_full,0,0,0,0.0,100.0,C,128,0.07,95.88,C,
+google_analytics_full,t_pagos_seguros_bolivar_full,0,0,0,0.0,100.0,C,128,0.07,95.31,C,
+servicio_seguros_bolivar_full,t_detalle_pqrs_full,0,0,0,0.0,100.0,C,128,0.07,94.8,B,
+seguros_bolivar_full,t_score_riesgo_cliente_full,0,0,0,0.0,100.0,C,128,0.07,95.67,C,
+bancaseguros_full,t_campanas_telemercadeo_emergia_full,0,0,0,0.0,100.0,C,128,0.07,94.66,B,
+bienestar_seguros_bolivar_full,t_consolidado_facturacion_eps_full,0,0,0,0.0,100.0,C,128,0.07,94.73,B,
+davivienda_full,t_campanas_gestion_full,0,0,0,0.0,100.0,C,128,0.07,94.59,B,
+seguros_bolivar_full,t_log_reserva_api_autos_full,0,0,0,0.0,100.0,C,128,0.07,95.09,C,
+talento_humano_full,t_activos_revisiones_full,0,0,0,0.0,100.0,C,128,0.07,94.52,B,
+bienestar_seguros_bolivar_full,t_red_propia_resultados_laboratorio_full,0,0,0,0.0,100.0,C,128,0.07,95.52,C,
+bienestar_seguros_bolivar_full,t_provision_primas_arl_full,0,0,0,0.0,100.0,C,128,0.07,95.38,C,
+bancaseguros_full,t_registro_davivienda_salud_su_medida_full,0,0,0,0.0,100.0,C,128,0.07,95.59,C,
+seguros_bolivar_full,t_motor_rentas_full,0,0,0,0.0,100.0,C,128,0.07,95.23,C,
+operaciones_log_fac_full,t_solicitud_servicios_full,0,0,0,0.0,100.0,C,127,0.07,96.09,C,
+seguros_bolivar_full,t_links_pagos_clientes_full,0,0,0,0.0,100.0,C,110,0.06,96.68,C,
+talento_humano_full,t_activos_no_entregados_full,0,0,0,0.0,100.0,C,102,0.06,96.8,C,
+seguros_bolivar_full,t_registros_transacciones_formatos_sarlaft_full,0,0,0,0.0,100.0,C,74,0.04,97.43,C,
+financiero_seguros_bolivar_full,t_a2000020_full,0,0,0,0.0,100.0,C,57,0.03,97.77,C,
+financiero_seguros_bolivar_full,t_a1000200_full,0,0,0,0.0,100.0,C,57,0.03,97.74,C,
+financiero_seguros_bolivar_full,t_a8000043_full,0,0,0,0.0,100.0,C,57,0.03,97.84,C,
+financiero_seguros_bolivar_full,t_c8299163_full,0,0,0,0.0,100.0,C,57,0.03,97.87,C,
+financiero_seguros_bolivar_full,t_a2000030_full,0,0,0,0.0,100.0,C,57,0.03,97.8,C,
+features_full,t_cartera_davivienda_full,0,0,0,0.0,100.0,C,52,0.03,97.93,C,
+google_analytics_full,t_productos_doctoraki_full,0,0,0,0.0,100.0,C,50,0.03,98.1,C,
+google_analytics_full,t_productos_seguros_bolivar_full,0,0,0,0.0,100.0,C,50,0.03,98.13,C,
+google_analytics_full,t_eventos_bolivar_conmigo_full,0,0,0,0.0,100.0,C,37,0.02,98.46,C,
+ops_datacloud_full,t_campanas_soat_full,0,0,0,0.0,100.0,C,36,0.02,98.51,C,
+bienestar_seguros_bolivar_full,t_consolidado_citas_ips_full,0,0,0,0.0,100.0,C,27,0.02,98.82,C,
+google_analytics_full,t_eventos_doctoraki_full,0,0,0,0.0,100.0,C,25,0.01,98.88,C,
+talento_humano_full,t_capacidad_descuento_full,0,0,0,0.0,100.0,C,25,0.01,98.87,C,
+talento_humano_full,t_seguimiento_vacaciones_full,0,0,0,0.0,100.0,C,25,0.01,98.96,C,
+cartera_full,t_registros_clientes_rastrillo_cartera_full,0,0,0,0.0,100.0,C,25,0.01,98.95,C,
+talento_humano_full,t_planta_aprobada_full,0,0,0,0.0,100.0,C,25,0.01,98.94,C,
+bienestar_seguros_bolivar_full,t_consolidado_ordenes_medicas_ips_full,0,0,0,0.0,100.0,C,21,0.01,99.0,C,
+el_libertador_full,t_novedades_full,0,0,0,0.0,100.0,C,15,0.01,99.24,C,
+el_libertador_full,t_devoluciones_full,0,0,0,0.0,100.0,C,15,0.01,99.22,C,
+bancaseguros_full,t_recaudo_full,0,0,0,0.0,100.0,C,14,0.01,99.3,C,
+financiero_seguros_bolivar_full,t_saldos_primas_recaudo_full,0,0,0,0.0,100.0,C,14,0.01,99.32,C,
+el_libertador_full,t_cambios_estados_siniestros_full,0,0,0,0.0,100.0,C,13,0.01,99.33,C,
+bienestar_seguros_bolivar_full,t_bolivar_conmigo_empresas_personas_full,0,0,0,0.0,100.0,C,12,0.01,99.37,C,
+el_libertador_full,t_clientes_vigentes_libertador_mes_full,0,0,0,0.0,100.0,C,12,0.01,99.39,C,
+seguros_bolivar_full,t_tienda_seguros_accidentes_personales_bolivar_full,0,0,0,0.0,100.0,C,12,0.01,99.42,C,
+seguros_bolivar_full,t_tienda_seguros_celulares_full,0,0,0,0.0,100.0,C,12,0.01,99.43,C,
+features_full,t_cliente_potencial_compra_full,0,0,0,0.0,100.0,C,12,0.01,99.38,C,
+asistencia_bolivar_full,t_asistencias_tomadas_full,0,0,0,0.0,100.0,C,11,0.01,99.44,C,
+seguros_bolivar_full,t_polizas_prim_nodevenga_reas_full,0,0,0,0.0,100.0,C,10,0.01,99.51,C,
+cien_cuadras_full,t_contactabilidad_whastapp_ciencuadras_full,0,0,0,0.0,100.0,C,7,0.0,99.65,C,
+el_libertador_full,t_cartera_asistencia_libertador_full,0,0,0,0.0,100.0,C,6,0.0,99.69,C,
+el_libertador_full,t_cartera_provision_libertador_full,0,0,0,0.0,100.0,C,6,0.0,99.7,C,
+davivienda_full,vw_blvr_con_individuos_relacionados_pn_pj_full,0,0,0,0.0,100.0,C,6,0.0,99.73,C,
+el_libertador_full,t_cartera_general_libertador_full,0,0,0,0.0,100.0,C,6,0.0,99.69,C,
+el_libertador_full,t_reporte_emisiones_libertador_colectiva_full,0,0,0,0.0,100.0,C,6,0.0,99.72,C,
+financiero_seguros_bolivar_full,t_gastos_proveedores_sitri_full,0,0,0,0.0,100.0,C,5,0.0,99.77,C,
+bienestar_seguros_bolivar_full,t_rips_data_usuarios_full,0,0,0,0.0,100.0,C,2,0.0,99.95,C,
+call_center_full,t_conservacion_purecloud_IA_full,0,0,0,0.0,100.0,C,2,0.0,99.94,C,
+servicio_seguros_bolivar_full,t_envio_encuestas_purecloud_full,0,0,0,0.0,100.0,C,1,0.0,99.98,C,
+seguros_bolivar_full,t_cumplimiento_remediacion_fatca_full,0,0,0,0.0,100.0,C,1,0.0,99.97,C,
+el_libertador_full,t_clientes_full,0,0,0,0.0,100.0,C,1,0.0,99.97,C,

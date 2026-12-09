@@ -1,0 +1,11 @@
+nombre_regla,dataset_nombre,tabla_nombre,periodicidad,campo_fecha,llave_primaria,metrica,filtro_where,umbral_tolerancia,activo,tipo_regla,sql_validacion,operador_evaluacion,severidad,notificar,responsable
+TABLA_COMPLETA,call_center_full,t_metricas_llamadas_full,DIARIO,FECHA_INICIO_CONVERSACION,,COUNT(1),1=1,0.75,true,,,,,,
+TABLA_COMPLETA,seguros_bolivar_full,t_detalles_bancaseguros_full,INTRADIARIO,FECHA_EMISION_ENDOSO,,COUNT(1),1=1,0.75,true,,,,,,
+TABLA_COMPLETA,seguros_bolivar_full,t_facturacion_full,DIARIO,FECHA_EMISION_ENDOSO,,COUNT(1),1=1,0.75,true,,,,,,
+POLIZAS_PROD_250_PRIMA_NN,seguros_bolivar_full,t_polizas_riesgos_endosos_full,INTRADIARIO,FECHA_EQUIPO,,SUM(PRIMA_EMITIDA),CODIGO_PRODUCTO = 250 AND CODIGO_RAMO_EMISION = 1 AND CODIGO_CANAL = 50 AND CODIGO_RAMO_CONTABLE = 1 AND NUMERO_SECUENCIA_POLIZA != 29836742820 AND ALTURA_POLIZA = '01',0.75,true,,,,,,
+POLIZAS_PROD_250_PRIMA_RR,seguros_bolivar_full,t_polizas_riesgos_endosos_full,INTRADIARIO,FECHA_EQUIPO,,SUM(PRIMA_EMITIDA),CODIGO_PRODUCTO = 250 AND CODIGO_RAMO_EMISION = 1 AND CODIGO_CANAL = 50 AND CODIGO_RAMO_CONTABLE = 1 AND NUMERO_SECUENCIA_POLIZA != 29836742820 AND ALTURA_POLIZA != '01',0.75,true,,,,,,
+POLIZAS_PROD_250_RAMO_1,seguros_bolivar_full,t_polizas_riesgos_endosos_full,INTRADIARIO,FECHA_EQUIPO,,COUNT(DISTINCT numero_secuencia_poliza),"codigo_producto=250 AND codigo_Ramo_emision=1 AND RIGHT(CAST(NUMERO_POLIZA AS STRING), 2) = '01'",0.75,true,,,,,,
+TABLA_COMPLETA,seguros_bolivar_full,t_polizas_riesgos_endosos_full,INTRADIARIO,FECHA_EQUIPO,,COUNT(1),1=1,0.75,true,,,,,,
+TABLA_COMPLETA,seguros_bolivar_full,t_recaudo_full,INTRADIARIO,FECHA_RECAUDO,,COUNT(1),1=1,0.75,true,,,,,,
+TABLA_COMPLETA,seguros_bolivar_full,t_resultados_comerciales_full,INTRADIARIO,FECHA_EMISION,,COUNT(1),1=1,0.75,true,,,,,,
+TABLA_COMPLETA,seguros_bolivar_full,t_siniestros_full,INTRADIARIO,FECHA_MOVIMIENTO,,COUNT(1),1=1,0.75,true,,,,,,

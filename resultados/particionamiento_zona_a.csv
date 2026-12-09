@@ -1,0 +1,59 @@
+ds,tb,cu,table_type,gb,total_rows,col_particion,cols_cluster,exige_filtro
+seguros_bolivar_full,t_facturacion_full,2156,BASE TABLE,206.5,334150789,CODIGO_RAMO_EMISION (INT64),NUMERO_SECUENCIA_POLIZA,false
+seguros_bolivar_full,t_polizas_riesgos_endosos_full,1721,CLONE,718.6,763639499,FECHA_EMISION_ENDOSO (TIMESTAMP),NUMERO_ENDOSO,false
+seguros_bolivar_full,t_resultados_comerciales_full,1284,BASE TABLE,491.1,679758171,FECHA_CORTE (TIMESTAMP),TIPO_REGISTRO,false
+operaciones_log_fac_full,t_actividades_operacion_full,801,BASE TABLE,3.1,4861986,FECHA_CREACION (TIMESTAMP),,false
+operaciones_log_fac_full,t_creados_operaciones_full,660,BASE TABLE,1.4,1917472,,,false
+seguros_bolivar_full,t_siniestros_full,617,BASE TABLE,53.2,69238699,CODIGO_RAMO_EMISION (INT64),FECHA_MOVIMIENTO,false
+golden_records_full,t_contactabilidad_clientes_full,564,BASE TABLE,14.4,35501001,,,false
+seguros_bolivar_full,t_polizas_tom_ase_vigentes_full,503,BASE TABLE,342.2,873188332,fecha_corte (TIMESTAMP),codigo_producto,false
+seguros_bolivar_full,t_indemnizaciones_bienestar_full,432,BASE TABLE,0.0,7287,,,false
+davivienda_full,t_individuos_relacionados_pn_pj_full,367,BASE TABLE,7.2,27952432,,,
+golden_records_full,t_clientes_vigentes_full,327,BASE TABLE,2340.6,2120101009,fecha_corte (DATE),,false
+seguros_bolivar_full,t_autos_riesgos_endosos_full,246,BASE TABLE,39.1,52101306,CODIGO_PRODUCTO (INT64),NUMERO_ENDOSO,false
+seguros_bolivar_full,t_clientes_juridicos_full,242,BASE TABLE,0.5,1284170,,,false
+operaciones_log_fac_full,t_expedidos_operaciones_full,238,BASE TABLE,0.8,1191934,,,false
+seguros_bolivar_full,t_clientes_naturales_full,226,BASE TABLE,8.3,19469625,,,false
+davivienda_full,vw_blvr_con_individuos_pn_datos_basicos_full,204,BASE TABLE,31.4,38016001,,,
+seguros_bolivar_full,t_detalles_bancaseguros_full,201,BASE TABLE,75.9,142048306,FECHA_EMISION_ENDOSO (TIMESTAMP),CODIGO_RAMO_EMISION,false
+davivienda_full,t_contactabilidad_clientes_full,201,BASE TABLE,11.7,27438181,,,
+operaciones_log_fac_full,t_devueltos_operaciones_full,197,BASE TABLE,0.1,183614,,,false
+seguros_bolivar_full,t_cliente_portal_aliados_full,195,BASE TABLE,58.6,75304632,,,false
+seguros_bolivar_full,t_datacredito_bolivar_full,183,BASE TABLE,44.8,33103684,,,false
+el_libertador_full,t_formulario_estudios_full,182,BASE TABLE,0.8,860972,,,false
+bancaseguros_full,comercial_t_planta_asesores_full,182,BASE TABLE,0.7,3769394,,,false
+bancaseguros_full,comercial_t_planta_informad_full,182,BASE TABLE,0.4,1494249,,,
+operaciones_log_fac_full,t_movimientos_solicitudes_operacion_full,181,BASE TABLE,1.3,1953066,,,false
+bancaseguros_full,comercial_t_comdavidiario_full,172,BASE TABLE,6.0,8071352,,,
+jelpit_full,t_usuarios_jelpit_conjuntos_full,169,BASE TABLE,0.3,934963,,,
+bancaseguros_full,t_causacion_full,167,BASE TABLE,69.8,364954210,fecha_corte (TIMESTAMP),,false
+bancaseguros_full,comercial_t_nuev_carg_siner_full,164,BASE TABLE,0.0,30,,,false
+call_center_full,t_conversaciones_grupo_full,151,BASE TABLE,60.9,107492578,fecha_inicio_participante (TIMESTAMP),tipo_participante,false
+el_libertador_full,t_estudios_full,150,BASE TABLE,2.3,3723890,FECHA_RADICA (TIMESTAMP),,false
+seguros_bolivar_full,t_antiguedad_cliente_full,142,BASE TABLE,1.9,19195698,,,
+seguros_bolivar_full,t_planta_comercial_historica_full,140,BASE TABLE,1.2,3184683,FECHA_CORTE (TIMESTAMP),,false
+seguros_bolivar_full,t_estrategia_renovacion_portal_aliados_full,136,BASE TABLE,6.5,7400152,,,false
+seguros_bolivar_full,t_riesgos_coberturas_full,126,BASE TABLE,1126.4,3234631308,FECHA_CORTE (TIMESTAMP),CODIGO_PRODUCTO,false
+seguros_bolivar_full,t_tienda_seguros_salud_agentes_full,120,BASE TABLE,0.0,48913,,,false
+davivienda_full,t_datacredito_bimestral2_full,119,BASE TABLE,2608.1,1909459418,fecha_corte (TIMESTAMP),,false
+contact_center_full,t_detalle_conversaciones_infobip_full,117,BASE TABLE,3.8,7615598,,,
+seguros_bolivar_full,t_polizas_full,116,BASE TABLE,286.6,357702029,FECHA_CORTE (TIMESTAMP),CODIGO_RAMO_EMISION,false
+seguros_bolivar_full,t_cliente_portal_aliados_resumen_v2_full,108,BASE TABLE,6.8,9108076,,,
+bancaseguros_full,comercial_t_planta_dv_full,106,BASE TABLE,0.1,296673,,,
+seguros_bolivar_full,t_intermediarios_al_dia_siniestros_full,90,CLONE,5.2,5538576,,,false
+bancaseguros_full,comercial_t_oficinas_dav_full,88,BASE TABLE,0.0,53910,,,
+contact_center_full,t_contenido_conversaciones_whatsapp_full,87,BASE TABLE,92.0,128598275,FECHA_INICIO_CONVERSACION (TIMESTAMP),ID_COLA,false
+encuestas_full,t_encuestas_survicate_embebido_full,87,BASE TABLE,10.1,23406430,,,
+call_center_full,t_metricas_llamadas_full,81,BASE TABLE,128.1,571760926,FECHA_INICIO_CONVERSACION (DATETIME),NOMBRE_COLA,false
+seguros_bolivar_full,t_pagos_siniestros_full,79,BASE TABLE,1.8,10012289,,,false
+bienestar_seguros_bolivar_full,t_pagos_arl_full,76,BASE TABLE,3.7,7415349,,,false
+davivienda_full,t_clientes_pn_full,72,BASE TABLE,1344.4,1991514373,fecha_corte (TIMESTAMP),,false
+cartera_full,t_reporte_general_cartera_full,72,BASE TABLE,2.1,2140841,,,
+seguros_bolivar_full,t_riesgos_exposicion_full,64,BASE TABLE,246.2,871883090,,CODIGO_RAMO_EMISION,
+seguros_bolivar_full,t_polizas_tom_ase_ben_vigentes_full,63,BASE TABLE,33.5,68549915,FECHA_INICIO_POLIZA (DATE),,false
+seguros_bolivar_full,t_recaudo_full,61,BASE TABLE,138.4,282225546,codigo_ramo_emision (INT64),numero_factura,false
+call_center_full,t_purecloud_transcripciones_full,59,BASE TABLE,188.7,501845048,HORA_TRANSCRIPCIONES_MIL (TIMESTAMP),EMISOR,false
+davivienda_full,vw_blvr_con_individuos_pn_contactabilidad_full,57,BASE TABLE,209.1,453090798,,,
+bienestar_seguros_bolivar_full,t_maestro_siniestros_is_mes_actual_full,55,BASE TABLE,0.0,0,,,false
+financiero_seguros_bolivar_full,t_listado_persistencia_historico_full,55,BASE TABLE,0.0,762,,,false
+seguros_bolivar_full,t_cartera_portal_aliados_full,54,BASE TABLE,2.3,2770641,,,false
