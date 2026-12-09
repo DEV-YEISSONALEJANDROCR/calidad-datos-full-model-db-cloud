@@ -91,10 +91,51 @@ def generar_sql(items: list, version: str) -> str:
     ])
 
 
+def lit_entero(v) -> str:
+    return "CAST(NULL AS INT64)" if v is None else str(int(v))
+
+
+def fila_catalogo(datos: dict) -> str:
+    dataset, tabla = datos["tabla"].split(".")
+    sla, carga = datos.get("sla", {}), datos.get("carga", {})
+    dias = sin_pendiente(sla.get("dias"))
+    campos = [
+        ("dataset_nombre", lit_texto(dataset)),
+        ("tabla_nombre", lit_texto(tabla)),
+        ("ranking_uso", lit_entero(datos.get("ranking_uso"))),
+        ("consultas_usuarios_180d", lit_entero(datos.get("consultas_usuarios_180d"))),
+        ("responsable", lit_texto(sin_pendiente(datos.get("responsable")))),
+        ("severidad_defecto", lit_texto(sin_pendiente(datos.get("severidad_defecto")))),
+        ("sla_hora", lit_texto(sin_pendiente(sla.get("hora_limite")))),
+        ("sla_dias", lit_texto(",".join(dias) if dias else None)),
+        ("modo_carga", lit_texto(sin_pendiente(carga.get("modo")))),
+        ("reintentable", lit_bool(carga.get("reintentable"))),
+        ("activo", "TRUE"),
+    ]
+    return "  STRUCT(" + ", ".join(f"{valor} AS {nombre}" for nombre, valor in campos) + ")"
+
+
+def generar_sql_catalogo(items: list, version: str) -> str:
+    filas = [fila_catalogo(datos) for _, datos, _ in items]
+    return "\n".join([
+        "-- GENERADO por generar_sql_carga.py desde reglas/*.yaml. NO EDITAR A MANO.",
+        "-- Catalogo de tablas del MVP: lo lee proc_dq_snapshot_metadatos.",
+        f"CREATE OR REPLACE TABLE `{PROYECTO}.{DATASET}.dq_catalogo_tablas`",
+        "CLUSTER BY dataset_nombre, tabla_nombre",
+        f"OPTIONS (description = {json.dumps('Catalogo de tablas _full del MVP, cargado desde YAML. Versión: ' + version)}) AS",
+        f"SELECT *, {lit_texto(version)} AS version_git, CURRENT_TIMESTAMP() AS actualizado_en",
+        "FROM UNNEST([",
+        ",\n".join(filas),
+        "]);",
+        "",
+    ])
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--version", default="local", help="commit o etiqueta de Git de los YAML")
     p.add_argument("--salida", type=Path, default=RAIZ / "reglas" / "generado" / "carga_reglas_yaml.sql")
+    p.add_argument("--salida-catalogo", type=Path, default=RAIZ / "reglas" / "generado" / "carga_catalogo_tablas.sql")
     args = p.parse_args()
 
     items = validar_carpeta(RAIZ / "reglas")
@@ -103,8 +144,9 @@ def main() -> int:
         return 1
     args.salida.parent.mkdir(parents=True, exist_ok=True)
     args.salida.write_text(generar_sql(items, args.version), encoding="utf-8", newline="\n")
+    args.salida_catalogo.write_text(generar_sql_catalogo(items, args.version), encoding="utf-8", newline="\n")
     total = sum(len(d["reglas"]) for _, d, _ in items)
-    print(f"SQL generado: {args.salida} | tablas: {len(items)} | reglas: {total}")
+    print(f"SQL generado: {args.salida} | {args.salida_catalogo} | tablas: {len(items)} | reglas: {total}")
     return 0
 
 
