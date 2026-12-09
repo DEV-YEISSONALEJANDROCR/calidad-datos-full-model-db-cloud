@@ -84,6 +84,7 @@ def bloque_reglas(frescura: dict | None, legacy: list[dict]) -> list[str]:
         "    piso_relativo: 0.3",
         "    calendario: festivos_co",
         "    semanas_baseline: 8",
+        "  - tipo: CAMBIO_ESQUEMA   # metadatos: compara las columnas con la foto anterior",
     ]
     for r in legacy:
         lineas += bloque_legacy(r)

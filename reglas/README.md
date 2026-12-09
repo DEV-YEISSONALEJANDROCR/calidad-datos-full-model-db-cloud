@@ -28,10 +28,11 @@ Una regla con un dato `PENDIENTE` del que depende queda `activo = FALSE` (column
 | `FRESCURA_CARGA` | Última modificación de la tabla frente al SLA (metadatos) | usa `sla` |
 | `FRESCURA_DATO` | Fecha máxima del dato frente a hoy | `campo_fecha`, `rezago_maximo_dias` |
 | `VOLUMEN_BANDA` | Volumen dentro de la banda mediana ± k·MAD del mismo día de la semana | `k`, `piso_relativo`, `semanas_baseline` (4 a 8), `calendario` |
-| `NULIDAD` | Máximo % de nulos por columna | `columnas: {COL: 0.01}` |
-| `UNICIDAD` | La llave no se repite | `llave: [COL1, COL2]` |
-| `CUSTOM` | SQL propio | `sql`, `operador`, `esperado`. Debe usar `{{tabla}}` y `{{filtro_particion}}` o `TABLESAMPLE`; sin DDL ni DML |
-| `LEGACY` | Regla que ya existe en `dq_parametria_reglas`, copiada sin cambios | igual que la tabla actual |
+| `CAMBIO_ESQUEMA` | Alerta si cambian los nombres, tipos u orden de las columnas frente a la foto anterior (metadatos) | ninguno |
+| `NULIDAD` | Máximo % de nulos por columna (aún no lo evalúa el motor v3) | `columnas: {COL: 0.01}` |
+| `UNICIDAD` | La llave no se repite (aún no lo evalúa el motor v3) | `llave: [COL1, COL2]` |
+| `CUSTOM` | SQL propio (aún no lo evalúa el motor v3) | `sql`, `operador`, `esperado`. Debe usar `{{tabla}}` y `{{filtro_particion}}` o `TABLESAMPLE`; sin DDL ni DML |
+| `LEGACY` | Regla que ya existe en `dq_parametria_reglas`, copiada sin cambios. La sigue evaluando el motor v2; el v3 la omite | igual que la tabla actual |
 
 ## Reglas del formato
 - Sangría de 2 espacios, sin tabuladores. Solo se admiten las claves de la tabla anterior; cualquier otra falla la validación.

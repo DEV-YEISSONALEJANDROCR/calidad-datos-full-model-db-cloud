@@ -29,6 +29,7 @@ reglas:
     piso_relativo: 0.3
     calendario: festivos_co
     semanas_baseline: 8
+  - tipo: CAMBIO_ESQUEMA   # metadatos: compara las columnas con la foto anterior
   - tipo: LEGACY
     nombre: POLIZAS_PROD_250_PRIMA_NN
     periodicidad: INTRADIARIO

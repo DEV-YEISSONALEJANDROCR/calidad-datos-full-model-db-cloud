@@ -38,6 +38,7 @@ ESQUEMA_REGLAS = {
     "FRESCURA_CARGA": (set(), set()),
     "FRESCURA_DATO": ({"campo_fecha", "rezago_maximo_dias"}, {"campo_fecha_origen"}),
     "VOLUMEN_BANDA": ({"k", "piso_relativo"}, {"calendario", "semanas_baseline"}),
+    "CAMBIO_ESQUEMA": (set(), set()),
     "NULIDAD": ({"columnas"}, set()),
     "UNICIDAD": ({"llave"}, set()),
     "CUSTOM": ({"nombre", "sql", "operador", "esperado"}, set()),
