@@ -152,6 +152,8 @@ def main() -> None:
     creados = omitidos = 0
     for n, uso in enumerate(usos, 1):
         clave = (uso["dataset_id"], uso["table_id"])
+        if "backup" in clave[1].lower():
+            continue  # las tablas de respaldo están fuera del alcance
         ruta = destino / f"{clave[0]}.{clave[1]}.yaml"
         if ruta.exists() and not args.forzar:
             omitidos += 1

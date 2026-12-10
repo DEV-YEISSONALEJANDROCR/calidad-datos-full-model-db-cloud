@@ -113,6 +113,8 @@ def _validar_cabecera(res: Resultado, datos: dict, nombre_archivo: str) -> None:
         res.error("tabla", "debe tener el formato dataset.tabla")
     elif tabla != nombre_archivo:
         res.error("tabla", f"no coincide con el nombre del archivo ({nombre_archivo})")
+    elif "backup" in tabla.lower():
+        res.error("tabla", "las tablas de respaldo (nombre con 'backup') están fuera del alcance")
     _o_pendiente(res, "responsable", datos.get("responsable"),
                  lambda v: isinstance(v, str) and bool(v.strip()), "texto no vacío")
     _o_pendiente(res, "severidad_defecto", datos.get("severidad_defecto"),

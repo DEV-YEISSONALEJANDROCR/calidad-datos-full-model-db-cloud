@@ -46,6 +46,7 @@ WITH uso AS (
     AND t.project_id = v_proyecto
     AND ENDS_WITH(t.dataset_id, '_full')
     AND ENDS_WITH(t.table_id, '_full')
+    AND NOT CONTAINS_SUBSTR(t.table_id, 'backup')     -- excluye respaldos (sin distinguir mayusculas)
     -- excluye escrituras sobre la propia tabla (MERGE/UPDATE/DELETE de los SPs)
     AND NOT (j.destination_table.project_id = t.project_id
              AND j.destination_table.dataset_id = t.dataset_id

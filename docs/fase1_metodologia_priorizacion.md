@@ -8,7 +8,7 @@ Elegir qué tablas `_full` entran primero al control de calidad, según cuánto 
 ## 2. Alcance y decisiones acordadas
 | Decisión | Valor |
 |---|---|
-| Universo | Tablas con sufijo `_full` en dataset y en tabla (ambos) |
+| Universo | Tablas con sufijo `_full` en dataset y en tabla (ambos), excluyendo las que tienen `backup` en el nombre (sin distinguir mayúsculas). Las 16 tablas backup que existen hoy en datasets `_full` no terminan en `_full`, así que el resultado (58 tablas) no cambia |
 | Ventana | 180 días (retención máxima de `INFORMATION_SCHEMA.JOBS`) |
 | Proyecto | Solo `sb-ecosistemaanalitico-lago` |
 | Fuente | `region-us`.`INFORMATION_SCHEMA.JOBS_BY_PROJECT` (metadatos, solo lectura) |
