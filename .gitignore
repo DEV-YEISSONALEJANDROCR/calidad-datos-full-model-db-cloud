@@ -21,3 +21,6 @@ __pycache__/
 
 # CSV crudo de la Fase 1 (incluye eco del script); se versiona el _limpio
 resultados/fase1_usabilidad.csv
+
+# Scripts auxiliares locales
+herramientas/local/

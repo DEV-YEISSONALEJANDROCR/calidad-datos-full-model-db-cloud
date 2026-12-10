@@ -10,6 +10,22 @@
 Lee las reglas de `dq_reglas_yaml` (cargada desde `reglas/*.yaml`). No notifica: eso lo hará el despachador.
 No modifica tablas `_full`, SPs ni objetos del motor v2.
 
+## Cómo se ejecuta: al final de cada SP
+No se programa nada adicional (sin Workflows ni Pub/Sub). Los SPs de carga ya terminan con
+`CALL oficina_de_datos.proc_dq_tabla_central('<dataset>', '<tabla>')`. La versión nueva de ese procedimiento
+(`sql/15_proc_dq_tabla_central_v3.sql`) hace:
+1. `proc_dq_motor_v2` (igual que hoy).
+2. Si la tabla está en `dq_catalogo_tablas`: `proc_dq_snapshot_tabla` (foto de esa tabla recién cargada) y `proc_dq_motor_v3`.
+
+Un fallo del paso 2 no hace fallar el SP de carga: queda como `ERROR` (regla `MOTOR_V3`) en `dq_resultados_v3`.
+Rollback: `backup/proc_dq_tabla_central_v2.sql`.
+
+Costo medido del paso 2 para una tabla (`t_facturacion_full`, 10/12/2026): 92 s, 26 consultas, 390 MB facturados,
+134 s de slot. Ese tiempo se suma a la duración de cada SP.
+
+La consulta programada diaria `proc_dq_snapshot_metadatos` (05:00) se mantiene: toma la foto de todas las tablas
+del catálogo, incluidas las que no tienen el `CALL` al final de su SP.
+
 ## Qué evalúa y de dónde lo lee
 | Regla | Fuente | Escanea datos de negocio |
 |---|---|---|
