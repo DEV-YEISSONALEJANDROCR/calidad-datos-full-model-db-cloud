@@ -3,7 +3,8 @@
 --
 -- CALL oficina_de_datos.proc_dq_motor_v3(dataset, tabla, modo)
 --   dataset, tabla : NULL evalua todas las tablas del catalogo (o todas las del dataset)
---   modo 'EJECUTAR'     : guarda en dq_resultados_v3 y devuelve un resumen por estado
+--   modo 'EJECUTAR'     : guarda en dq_resultados_sp (mismo log del v2, mensaje con prefijo [v3])
+--                         y devuelve un resumen por estado
 --   modo 'SIMULAR'      : no guarda; devuelve el detalle
 --   modo 'SIMULAR_TODO' : como SIMULAR, pero tambien evalua las reglas inactivas por datos
 --                         PENDIENTE, con valores supuestos (columna valores_por_defecto)
@@ -63,8 +64,12 @@ BEGIN
   END IF;
   SET v_todo = (v_modo = 'SIMULAR_TODO');
 
-  CREATE TEMP TABLE _res AS
-  SELECT * FROM `sb-ecosistemaanalitico-lago.oficina_de_datos.dq_resultados_v3` WHERE FALSE;
+  CREATE TEMP TABLE _res (
+    id_ejecucion STRING, ejecutado_en TIMESTAMP, fecha DATE, dataset_nombre STRING, tabla_nombre STRING,
+    nombre_regla STRING, tipo_regla STRING, estado STRING, severidad STRING,
+    valor_observado FLOAT64, valor_esperado FLOAT64, limite_inferior FLOAT64, limite_superior FLOAT64,
+    puntos_baseline INT64, fecha_referencia TIMESTAMP, mensaje STRING, valores_por_defecto STRING,
+    sql_ejecutado STRING, duracion_ms INT64, version_git STRING);
 
   -- Reglas en alcance. Inactivas por PENDIENTE solo en SIMULAR_TODO. LEGACY queda fuera (v2).
   CREATE TEMP TABLE _reglas AS
@@ -385,7 +390,18 @@ BEGIN
   -- 6. Salida
   -- ---------------------------------------------------------------
   IF v_modo = 'EJECUTAR' THEN
-    INSERT INTO `sb-ecosistemaanalitico-lago.oficina_de_datos.dq_resultados_v3` SELECT * FROM _res;
+    -- Mismo log que el motor v2. Columnas propias del v2 (filtro, periodicidad, promedios) quedan NULL;
+    -- la banda de volumen y los dias comparables van en mensaje_detalle.
+    INSERT INTO `sb-ecosistemaanalitico-lago.oficina_de_datos.dq_resultados_sp` (
+      id_ejecucion, fecha_ejecucion, nombre_regla, metrica_evaluada, dataset_nombre, tabla_nombre,
+      fecha_maxima_encontrada, estado_calidad, mensaje_detalle,
+      tipo_regla, valor_observado, valor_esperado, severidad, sql_ejecutado, duracion_ms)
+    SELECT
+      GENERATE_UUID(), DATETIME(ejecutado_en, 'America/Bogota'), UPPER(nombre_regla), UPPER(tipo_regla),
+      dataset_nombre, tabla_nombre, fecha_referencia, estado,
+      CONCAT('[v3] ', mensaje, IFNULL(CONCAT(' Version reglas: ', version_git, '.'), '')),
+      tipo_regla, valor_observado, valor_esperado, severidad, sql_ejecutado, duracion_ms
+    FROM _res;
     SELECT v_id AS id_ejecucion, estado, COUNT(*) AS reglas FROM _res GROUP BY estado ORDER BY estado;
   ELSE
     SELECT * FROM _res ORDER BY dataset_nombre, tabla_nombre, tipo_regla, nombre_regla;

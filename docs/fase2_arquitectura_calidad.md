@@ -30,16 +30,14 @@ Estas valoraciones de costo son cualitativas. Antes de adoptar A o D hay que val
 ## 3. Arquitectura propuesta
 
 ```
-Git (YAML por tabla)  ──CI──▶  dq_parametria_reglas (tabla, materializada)
-                                      │
- INFORMATION_SCHEMA (TABLE_STORAGE, PARTITIONS, JOBS, COLUMNS)
-        │  snapshot diario (casi 0 bytes)
-        ▼
- dq_snapshot_metadatos ─▶ proc_dq_motor_v3 (evalúa por tipo_regla) ─▶ dq_resultados_sp
-                                      ▲                                   │
- Cloud Scheduler / Workflows (hora de SLA)  +  evento "SP terminó"        ▼
-                                                           Vista de auditoría → Looker Studio
-                                                                          + alertas (Fase 3)
+SP de carga (actualiza la tabla)
+  └─ al final: CALL proc_dq_tabla_central('dataset', 'tabla')
+        ├─ 1. proc_dq_motor_v2 ── reglas de dq_parametria_reglas ──────────────┐
+        └─ 2. si la tabla está en el catálogo:                                 │
+              proc_dq_snapshot_tabla (metadatos de la tabla, casi 0 bytes)     ├─▶ dq_resultados_sp (un solo log)
+              proc_dq_motor_v3 ── reglas de dq_reglas_yaml (desde Git) ────────┘        │
+                                                                                         ▼
+                                                                  Notificación por Chat y tablero (Fase 3)
 ```
 
 ### 3.1 Reglas por tabla, mantenibles
@@ -111,10 +109,13 @@ SELECT med,
 FROM m;
 ```
 
-### 3.4 Desacople de los SPs
-- Los SPs y sus Scheduled Queries no se tocan.
-- La evaluación corre por su cuenta: (a) a la hora de SLA de cada tabla (vigilante: si no cargó, alerta), y (b) opcionalmente al terminar el job, vía un sink de Cloud Logging filtrado por `destination_table` hacia Pub/Sub y Workflows.
-- Beneficio: un SP que falla o no se ejecuta ya no deja a su control de calidad sin correr, que era una debilidad del "mini SP" al final.
+### 3.4 Ejecución al final de cada SP (decisión del 10/12/2026)
+- Se mantiene el modelo actual: cada SP de carga termina con `CALL proc_dq_tabla_central('<dataset>', '<tabla>')`.
+  No se programa nada adicional (sin Scheduler, Workflows ni Pub/Sub).
+- `proc_dq_tabla_central` ejecuta el motor v2 (reglas de la paramétrica) y, si la tabla está en el catálogo, la foto de metadatos y el motor v3. Ambos escriben en `dq_resultados_sp`.
+- Para incorporar una tabla, su SP debe terminar con ese `CALL` (hoy lo tienen 7 de las 58 del MVP).
+- Límite conocido: si un SP no se ejecuta o falla antes del `CALL`, ese día no queda registro. Detectarlo requeriría un proceso fuera del SP, que por ahora se descarta.
+- Detalle y costos medidos: `docs/motor_v3.md`.
 
 ### 3.5 Modelo de datos nuevo (aditivo)
 - `dq_snapshot_metadatos` (fecha, tabla, filas, bytes, última_modificación, hash_esquema).

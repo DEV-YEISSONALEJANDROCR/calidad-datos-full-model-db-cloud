@@ -8,7 +8,8 @@
 -- Orden:
 --   1. Motor v2 (igual que hoy).
 --   2. Si la tabla esta en dq_catalogo_tablas: foto de metadatos de esa tabla y motor v3.
--- Un fallo del paso 2 no tumba el SP de carga: se registra como ERROR en dq_resultados_v3.
+-- Ambos pasos escriben en el mismo log: dq_resultados_sp (los del v3 con prefijo [v3] en el mensaje).
+-- Un fallo del paso 2 no tumba el SP de carga: se registra como ERROR (regla MOTOR_V3) en ese log.
 -- Rollback: backup/proc_dq_tabla_central_v2.sql
 -- =====================================================================
 CREATE OR REPLACE PROCEDURE `sb-ecosistemaanalitico-lago.oficina_de_datos.proc_dq_tabla_central`(
@@ -27,10 +28,12 @@ BEGIN
       CALL `sb-ecosistemaanalitico-lago.oficina_de_datos.proc_dq_motor_v3`(p_dataset, p_tabla, 'EJECUTAR');
     END IF;
   EXCEPTION WHEN ERROR THEN
-    INSERT INTO `sb-ecosistemaanalitico-lago.oficina_de_datos.dq_resultados_v3`
-      (id_ejecucion, ejecutado_en, fecha, dataset_nombre, tabla_nombre, nombre_regla, tipo_regla, estado, mensaje)
-    VALUES (GENERATE_UUID(), CURRENT_TIMESTAMP(), CURRENT_DATE('America/Bogota'),
-            COALESCE(p_dataset, '(nulo)'), COALESCE(p_tabla, '(nulo)'), 'MOTOR_V3', 'MOTOR', 'ERROR',
-            SUBSTR(CONCAT('Fallo el control v3 al final del SP: ', @@error.message), 1, 1000));
+    INSERT INTO `sb-ecosistemaanalitico-lago.oficina_de_datos.dq_resultados_sp`
+      (id_ejecucion, fecha_ejecucion, nombre_regla, metrica_evaluada, dataset_nombre, tabla_nombre,
+       estado_calidad, mensaje_detalle, tipo_regla)
+    VALUES (GENERATE_UUID(), CURRENT_DATETIME('America/Bogota'), 'MOTOR_V3', 'MOTOR',
+            p_dataset, p_tabla, 'ERROR',
+            SUBSTR(CONCAT('[v3] Fallo el control de metadatos al final del SP: ', @@error.message), 1, 1000),
+            'MOTOR');
   END;
 END;

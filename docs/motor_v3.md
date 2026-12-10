@@ -5,7 +5,7 @@
 | Parámetro | Valores |
 |---|---|
 | `dataset`, `tabla` | `NULL` evalúa todo el catálogo (o todo un dataset) |
-| `modo` | `EJECUTAR`: guarda en `dq_resultados_v3`. `SIMULAR`: no guarda. `SIMULAR_TODO`: no guarda y además evalúa las reglas que esperan datos `PENDIENTE`, con valores supuestos |
+| `modo` | `EJECUTAR`: guarda en `dq_resultados_sp`, el mismo log del v2. `SIMULAR`: no guarda. `SIMULAR_TODO`: no guarda y además evalúa las reglas que esperan datos `PENDIENTE`, con valores supuestos |
 
 Lee las reglas de `dq_reglas_yaml` (cargada desde `reglas/*.yaml`). No notifica: eso lo hará el despachador.
 No modifica tablas `_full`, SPs ni objetos del motor v2.
@@ -17,14 +17,38 @@ No se programa nada adicional (sin Workflows ni Pub/Sub). Los SPs de carga ya te
 1. `proc_dq_motor_v2` (igual que hoy).
 2. Si la tabla está en `dq_catalogo_tablas`: `proc_dq_snapshot_tabla` (foto de esa tabla recién cargada) y `proc_dq_motor_v3`.
 
-Un fallo del paso 2 no hace fallar el SP de carga: queda como `ERROR` (regla `MOTOR_V3`) en `dq_resultados_v3`.
-Rollback: `backup/proc_dq_tabla_central_v2.sql`.
+Un fallo del paso 2 no hace fallar el SP de carga: queda como `ERROR` (regla `MOTOR_V3`) en el log.
+Desplegado el 10/12/2026 20:21 UTC. Rollback: `backup/proc_dq_tabla_central_v2.sql`.
 
-Costo medido del paso 2 para una tabla (`t_facturacion_full`, 10/12/2026): 92 s, 26 consultas, 390 MB facturados,
-134 s de slot. Ese tiempo se suma a la duración de cada SP.
+## Un solo log: `dq_resultados_sp`
+Los dos motores escriben en la misma tabla, que es la que usará la notificación por Chat (fase siguiente).
+Las filas del v3 se distinguen por `tipo_regla` (`FRESCURA_CARGA`, `FRESCURA_DATO`, `VOLUMEN_BANDA`, `CAMBIO_ESQUEMA`, `MOTOR`)
+y por el prefijo `[v3]` en `mensaje_detalle`. Columnas propias del v2 (`filtro_aplicado`, `periodicidad_carga`,
+promedios) quedan en `NULL`; la banda de volumen va en el mensaje.
+Estados posibles en el log: `OK`, `ALERTA`, `ERROR` (v2 y v3) y, solo del v3, `SIN_HISTORIA`, `SIN_DATOS`,
+`NO_APLICA`, `CUBIERTA_V2`. La notificación debe filtrar `ALERTA` y `ERROR`.
 
-La consulta programada diaria `proc_dq_snapshot_metadatos` (05:00) se mantiene: toma la foto de todas las tablas
-del catálogo, incluidas las que no tienen el `CALL` al final de su SP.
+## Prueba con `t_polizas_riesgos_endosos_full` (10/12/2026)
+`CALL proc_dq_tabla_central('seguros_bolivar_full', 't_polizas_riesgos_endosos_full')`, sin ejecutar el SP de carga.
+- Log: 8 filas del v2 (4 reglas × frescura y volumen) y 2 del v3 (`CAMBIO_ESQUEMA` OK, `FRESCURA_DATO` CUBIERTA_V2).
+- Duración total: 124 s. Del total:
+
+| Paso | Consultas | GB facturados | Slot (s) |
+|---|---|---|---|
+| v2 (reglas de la paramétrica) | 8 | 108,4 | 462 |
+| Foto de la tabla | 12 | 0,22 | 120 |
+| v3 | 25 | 0,20 | 81 |
+
+El control de metadatos suma unos 0,4 GB y cerca de 75 s a cada SP. El costo dominante es el del v2:
+sus 4 reglas legacy leen 108 GB de esta tabla en cada ejecución.
+
+## Sin consulta programada
+La consulta programada `proc_dq_snapshot_metadatos` (05:00) se eliminó el 10/12/2026: la foto la toma cada SP
+al terminar, vía `proc_dq_tabla_central`. Consecuencias:
+- Una tabla empieza a acumular historia (y la banda de volumen a funcionar) desde que su SP tiene el `CALL`.
+- Si un SP no se ejecuta o falla antes del `CALL`, no hay registro de ese día.
+- `FRESCURA_CARGA` evaluada al final del propio SP siempre da `OK` (la tabla se acaba de modificar).
+`proc_dq_snapshot_metadatos()` se conserva para tomar a mano la foto de todo el catálogo.
 
 ## Qué evalúa y de dónde lo lee
 | Regla | Fuente | Escanea datos de negocio |

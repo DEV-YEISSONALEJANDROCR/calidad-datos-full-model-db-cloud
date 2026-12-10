@@ -95,7 +95,7 @@ S2 = """
    <li><b>Controles:</b> frescura de carga y de dato, volumen, nulidad, unicidad, esquema y consistencia.</li>
    <li><b>Metadatos primero:</b> <code>TABLE_STORAGE</code>, <code>PARTITIONS</code>, <code>JOBS</code> cuestan casi 0 bytes. Nada de <code>SELECT *</code>.</li>
    <li><b>Volatilidad:</b> banda mediana ± k·MAD del mismo día de la semana (8 semanas), con festivos y piso relativo.</li>
-   <li><b>Atado a la ejecución del SP:</b> se dispara al terminar la carga. Si a la hora de SLA el SP no terminó, alerta.</li>
+   <li><b>Al final de cada SP:</b> el <code>CALL</code> a <code>proc_dq_tabla_central</code> que ya existe evalúa la paramétrica y los metadatos. Un solo log, sin programación adicional.</li>
   </ul>
   <h2>Opciones comparadas</h2>
   <table>
